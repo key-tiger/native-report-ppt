@@ -1,0 +1,73 @@
+{
+  "canvas": {
+    "width_in": 13.333333,
+    "height_in": 7.5
+  },
+  "fonts": {
+    "east_asian": "微软雅黑",
+    "latin": "Arial",
+    "complex_script": "Arial",
+    "math": "Cambria Math",
+    "academic_latin": "Times New Roman"
+  },
+  "colors": {
+    "navy": "002060",
+    "blue": "143377",
+    "active_blue": "305496",
+    "paper": "FFFFFF",
+    "ink": "222222",
+    "muted": "595959",
+    "pale_blue": "F5FAFE",
+    "ice_blue": "EEF4FB",
+    "soft_blue_tag": "DCE8F7",
+    "transition_green": "2E8B57",
+    "inactive": "D2D2D2",
+    "red": "C00000",
+    "urgent_red": "FF0000",
+    "yellow": "FFC000",
+    "orange": "C55A11",
+    "pale_orange": "FEF0DC",
+    "secondary_blue": "023C8C",
+    "teal_blue": "005086"
+  },
+  "sizes_pt": {
+    "cover": 40,
+    "header": 28,
+    "title": 24,
+    "module": 20,
+    "body": 16,
+    "large_body": 18,
+    "label": 14,
+    "footnote": 12,
+    "conclusion": 26
+  },
+  "layout": {
+    "left_in": 0.35,
+    "right_in": 0.35,
+    "gap_in": 0.25,
+    "header_y_in": 0.16,
+    "header_h_in": 0.56,
+    "rule_y_in": 0.88,
+    "title_y_in": 1,
+    "title_h_in": 0.45,
+    "footer_y_in": 6.9,
+    "footer_h_in": 0.6
+  },
+  "lines_pt": {
+    "panel": 1,
+    "connector": 1.25,
+    "icon": 1.5
+  },
+  "notes": {
+    "basis": "Onsite actual typography and colors with normalized implementation defaults; see references/design-system.md",
+    "normalized_colors": [
+      "active_blue",
+      "ink",
+      "muted",
+      "orange"
+    ],
+    "normalized_sizes": [
+      "conclusion"
+    ]
+  }
+}

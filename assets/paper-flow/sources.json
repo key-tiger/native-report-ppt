@@ -1,0 +1,1530 @@
+{
+  "schema_version": 1,
+  "study_date": "2026-11-09",
+  "archive": "优秀论文.zip",
+  "archive_sha256": "ebac4f974ea7074403ee11e04afb26ab18344b236f170e5df7e5d568115f5d66",
+  "scope": {
+    "papers": 11,
+    "pdf_pages_text_scanned": 606,
+    "figures_visually_reviewed": 53,
+    "pattern_families": 13,
+    "selection": "全页文本与图注扫描，按流程、思维导图、指标树、框架及验证示意定位并视觉审阅；附录代码不作为模板。",
+    "page_numbering": "PDF物理页码，从1开始；论文印刷页码可能不同。",
+    "palette_method": "raster_palette_samples为裁图20色量化后的代表采样，含抗锯齿/压缩影响；Onsite新作色值见design-tokens.json。"
+  },
+  "papers": [
+    {
+      "id": "A2021",
+      "file": "A2021.pdf",
+      "title": "基于混沌郊狼算法的”FAST” 反射面变位方案优化设计",
+      "pages": 35,
+      "sha256": "fae8a59d928b7ace7de8a26e48bf9b85061e4bc149e95cb224915749c1050278",
+      "selected_figures": 2
+    },
+    {
+      "id": "A2023",
+      "file": "A2023.pdf",
+      "title": "基于坐标变换和双步优化的定日镜场布局分析",
+      "pages": 48,
+      "sha256": "f0330fcbf1b8ef45b517bd8a10b792a7cbbb08eecc6d8f8ed70c10993c10fbba",
+      "selected_figures": 3
+    },
+    {
+      "id": "B2020",
+      "file": "B2020.pdf",
+      "title": "基于风险决策和非合作博弈的穿越沙漠策略设计",
+      "pages": 72,
+      "sha256": "656b0ec8264a1581ccf593cae1e96b6dde2146a532c65a5677f52634df045638",
+      "selected_figures": 4
+    },
+    {
+      "id": "B2021",
+      "file": "B2021.pdf",
+      "title": "乙醇偶合制备C4 烯烃",
+      "pages": 37,
+      "sha256": "e7f697a7baceb249c3250754d9b1e2c936cf0f62b5fc4a8e56a1de3315d60f23",
+      "selected_figures": 5
+    },
+    {
+      "id": "B2022",
+      "file": "B2022.pdf",
+      "title": "基于几何无源定位模型和灰狼优化算法的无人机编队调整策略",
+      "pages": 27,
+      "sha256": "20a1ea95fa067965fbf6b985dca6fe80ea69e9688f56bcb09ade6b90af693d6c",
+      "selected_figures": 5
+    },
+    {
+      "id": "B2023",
+      "file": "B2023.pdf",
+      "title": "基于自定义群智能算法和斑马算法的多波束测线布线方案设计",
+      "pages": 45,
+      "sha256": "fd612bca874b435859ead5abf966fa53f2837a2e8e63a623726042dc1352466d",
+      "selected_figures": 4
+    },
+    {
+      "id": "B2024",
+      "file": "B2024.pdf",
+      "title": "基于序贯概率比检验与霜冰优化算法的生产决策方案设计",
+      "pages": 50,
+      "sha256": "ae666c82b89aded55b4d73aa80dfc0b44cec75f59c577db353c7fc25a5249f72",
+      "selected_figures": 7
+    },
+    {
+      "id": "C2020",
+      "file": "C2020.pdf",
+      "title": "基于灰色评价和人工鱼群优化算法的中小微企业信贷决策分析",
+      "pages": 87,
+      "sha256": "de439192b29445fea26d71633dcb777d62c7bb241ced0ea8bd97533480041e20",
+      "selected_figures": 3
+    },
+    {
+      "id": "C2021",
+      "file": "C2021.pdf",
+      "title": "基于分层目标优化模型和改进蚁狮算法的原材料供应策略优化",
+      "pages": 51,
+      "sha256": "44868096242171a6cc103de59669c01244d485efbc9dd5630076bfa6c569fe35",
+      "selected_figures": 7
+    },
+    {
+      "id": "C2022",
+      "file": "C2022.pdf",
+      "title": "古代玻璃制品的成分分类与鉴别分析",
+      "pages": 67,
+      "sha256": "28c8357bfc4e0909da5588619ebb5df0fa55c6abab8a42025399df0f609ea3e1",
+      "selected_figures": 8
+    },
+    {
+      "id": "C2023",
+      "file": "C2023.pdf",
+      "title": "基于非线性规划模型的生鲜商超定价与补货联合决策",
+      "pages": 87,
+      "sha256": "0477c58c8fd0e06a18ea08ead55626fabc3a37a509e51b00f4e80c46528b63f1",
+      "selected_figures": 5
+    }
+  ],
+  "figures": [
+    {
+      "id": "A2021-p08",
+      "paper": "A2021",
+      "pdf_page": 8,
+      "caption": "图5 蒙特卡洛算法流程图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        255.8826904296875,
+        527.410400390625,
+        390.9119873046875
+      ],
+      "file": "A2021-p08.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "横向主干配外侧回路，判断出口的“是/否”贴近实际分支。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/A2021-p08.png",
+      "raster_palette_samples": [
+        "#4572C3",
+        "#3D61A9",
+        "#9EB5D8",
+        "#4572C6",
+        "#6986BA"
+      ]
+    },
+    {
+      "id": "A2021-p13",
+      "paper": "A2021",
+      "pdf_page": 13,
+      "caption": "图11 郊狼算法流程图",
+      "crop_pdf_points": [
+        113.22000122070312,
+        359.13800048828125,
+        482.0569152832031,
+        477.864013671875
+      ],
+      "file": "A2021-p13.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "两行折返压缩长算法，回路沿外侧返回更新节点。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/A2021-p13.png",
+      "raster_palette_samples": [
+        "#4572C3",
+        "#3D62AB",
+        "#4271C7",
+        "#6F88BC",
+        "#9CB3D9"
+      ]
+    },
+    {
+      "id": "A2023-p04",
+      "paper": "A2023",
+      "pdf_page": 4,
+      "caption": "图1 问题一思路分析图",
+      "crop_pdf_points": [
+        70.13300323486328,
+        433.7262878417969,
+        525.1444702148438,
+        576.18798828125
+      ],
+      "file": "A2023-p04.png",
+      "families": [
+        "F08",
+        "F02"
+      ],
+      "lesson": "中心主题两侧分别展开建模与求解，分区容纳同类叶节点。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/A2023-p04.png",
+      "raster_palette_samples": [
+        "#77A7A0",
+        "#BADADA"
+      ]
+    },
+    {
+      "id": "A2023-p14",
+      "paper": "A2023",
+      "pdf_page": 14,
+      "caption": "图8 问题二思路分析图",
+      "crop_pdf_points": [
+        113.22000122070312,
+        67.86148071289062,
+        482.0569152832031,
+        258.11199951171875
+      ],
+      "file": "A2023-p14.png",
+      "families": [
+        "F02",
+        "F05"
+      ],
+      "lesson": "右展三主枝，优化主枝细分为目标、变量、约束和二步优化。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/A2023-p14.png",
+      "raster_palette_samples": [
+        "#7893A3",
+        "#88CBB5"
+      ]
+    },
+    {
+      "id": "A2023-p20",
+      "paper": "A2023",
+      "pdf_page": 20,
+      "caption": "图12 问题三思路分析图",
+      "crop_pdf_points": [
+        113.22000122070312,
+        235.05670166015625,
+        482.0569152832031,
+        423.0010070800781
+      ],
+      "file": "A2023-p20.png",
+      "families": [
+        "F02",
+        "F05"
+      ],
+      "lesson": "复用同一问题结构时保持节点层级和分组位置对应。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/A2023-p20.png",
+      "raster_palette_samples": [
+        "#77C5AA",
+        "#718FA2"
+      ]
+    },
+    {
+      "id": "B2020-p03",
+      "paper": "B2020",
+      "pdf_page": 3,
+      "caption": "图1 问题一思路图",
+      "crop_pdf_points": [
+        113.22380065917969,
+        550.494140625,
+        482.14703369140625,
+        702.6173095703125
+      ],
+      "file": "B2020-p03.png",
+      "families": [
+        "F05"
+      ],
+      "lesson": "目标、变量、约束左侧聚合，再指向求解器与求解策略。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2020-p03.png",
+      "raster_palette_samples": [
+        "#4472C4",
+        "#5B9BD5",
+        "#8BAAD4",
+        "#AFBCD3",
+        "#BED1E7"
+      ]
+    },
+    {
+      "id": "B2020-p09",
+      "paper": "B2020",
+      "pdf_page": 9,
+      "caption": "图5 问题二思路图",
+      "crop_pdf_points": [
+        113.22403717041016,
+        67.59573364257812,
+        482.26361083984375,
+        250.40072631835938
+      ],
+      "file": "B2020-p09.png",
+      "families": [
+        "F07",
+        "F01"
+      ],
+      "lesson": "总览与局部决策用虚线范围区分，短期/长期目标并列。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2020-p09.png",
+      "raster_palette_samples": [
+        "#4472C4",
+        "#5B9BD5",
+        "#7AA8D8",
+        "#BED2EA",
+        "#B1C1D6"
+      ]
+    },
+    {
+      "id": "B2020-p12",
+      "paper": "B2020",
+      "pdf_page": 12,
+      "caption": "图7 决策总体思路图",
+      "crop_pdf_points": [
+        113.21922302246094,
+        248.1497039794922,
+        482.10589599609375,
+        421.1387939453125
+      ],
+      "file": "B2020-p12.png",
+      "families": [
+        "F06",
+        "F13"
+      ],
+      "lesson": "两阶段目标用分隔线区分，各阶段内按条件展开策略树。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2020-p12.png",
+      "raster_palette_samples": [
+        "#2E75B6",
+        "#4472C4",
+        "#83AAD4",
+        "#5A8EC7",
+        "#B1C4D8"
+      ]
+    },
+    {
+      "id": "B2020-p14",
+      "paper": "B2020",
+      "pdf_page": 14,
+      "caption": "图8 行为策略选择示意图",
+      "crop_pdf_points": [
+        158.56375122070312,
+        67.69818115234375,
+        436.8527526855469,
+        233.44668579101562
+      ],
+      "file": "B2020-p14.png",
+      "families": [],
+      "lesson": "机制示意补充：动作位置与效用值对应，用于解释决策选择；不单独归为流程模板。",
+      "reviewed_visual": true,
+      "role": "mechanism_context",
+      "source_image": "figures/B2020-p14.png",
+      "raster_palette_samples": [
+        "#FF0000",
+        "#24AB61",
+        "#FF2121"
+      ]
+    },
+    {
+      "id": "B2021-p03",
+      "paper": "B2021",
+      "pdf_page": 3,
+      "caption": "图2 问题一思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        526.78076171875,
+        527.410400390625,
+        751.4610595703125
+      ],
+      "file": "B2021-p03.png",
+      "families": [
+        "F08"
+      ],
+      "lesson": "中心主题分配数据来源和理论依据，外侧辅助箭头标注理论支撑与验证。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2021-p03.png",
+      "raster_palette_samples": [
+        "#2F80ED",
+        "#EC0404",
+        "#F3A05E",
+        "#F4CD66",
+        "#229655"
+      ]
+    },
+    {
+      "id": "B2021-p09",
+      "paper": "B2021",
+      "pdf_page": 9,
+      "caption": "图10 问题二思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        414.4705810546875,
+        527.410400390625,
+        599.8350219726562
+      ],
+      "file": "B2021-p09.png",
+      "families": [
+        "F08",
+        "F02"
+      ],
+      "lesson": "左右信息量不同，按内容占位；分组框收纳对照条件与检验。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2021-p09.png",
+      "raster_palette_samples": [
+        "#65947E",
+        "#80BCD7",
+        "#FEA482",
+        "#CB99BE",
+        "#A1505F"
+      ]
+    },
+    {
+      "id": "B2021-p13",
+      "paper": "B2021",
+      "pdf_page": 13,
+      "caption": "图15 GRNN 网络结构图",
+      "crop_pdf_points": [
+        169.91299438476562,
+        267.7501220703125,
+        425.3638000488281,
+        444.62896728515625
+      ],
+      "file": "B2021-p13.png",
+      "families": [
+        "F12"
+      ],
+      "lesson": "同层节点按列对齐，层名在底部，输入输出符号紧邻层边缘。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2021-p13.png",
+      "raster_palette_samples": [
+        "#FFFF00",
+        "#FFC000",
+        "#34A471",
+        "#6096E6",
+        "#B22337"
+      ]
+    },
+    {
+      "id": "B2021-p15",
+      "paper": "B2021",
+      "pdf_page": 15,
+      "caption": "图17 CV 算法优化GRNN 流程图",
+      "crop_pdf_points": [
+        158.572998046875,
+        297.1520690917969,
+        436.702392578125,
+        468.63299560546875
+      ],
+      "file": "B2021-p15.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "参数更新、停止判断与最终输出形成清晰回路，避免判断条件写成操作名。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2021-p15.png",
+      "raster_palette_samples": [
+        "#56CA95",
+        "#FFBA55",
+        "#6096E6",
+        "#EC5F74",
+        "#B7E2D4"
+      ]
+    },
+    {
+      "id": "B2021-p16",
+      "paper": "B2021",
+      "pdf_page": 16,
+      "caption": "图18 问题三思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        288.7441101074219,
+        527.410400390625,
+        410.5559997558594
+      ],
+      "file": "B2021-p16.png",
+      "families": [
+        "F05",
+        "F08"
+      ],
+      "lesson": "问题主题连接优化要素和算法改动，交叉依赖宜移到外侧并加标签。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2021-p16.png",
+      "raster_palette_samples": [
+        "#F56582",
+        "#EF918C",
+        "#FFC000",
+        "#1E6188",
+        "#FFFF00"
+      ]
+    },
+    {
+      "id": "B2022-p04",
+      "paper": "B2022",
+      "pdf_page": 4,
+      "caption": "图1 问题一(1) 思路",
+      "crop_pdf_points": [
+        90.54499816894531,
+        67.86441040039062,
+        504.732177734375,
+        234.52200317382812
+      ],
+      "file": "B2022-p04.png",
+      "families": [
+        "F02",
+        "F13"
+      ],
+      "lesson": "少量粗主枝配无框短标签，叶端说明几何步骤的落点。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2022-p04.png",
+      "raster_palette_samples": [
+        "#021531",
+        "#F4CB55",
+        "#1E2C3F",
+        "#E89237",
+        "#D54D45"
+      ]
+    },
+    {
+      "id": "B2022-p10",
+      "paper": "B2022",
+      "pdf_page": 10,
+      "caption": "图7 问题一(2) 思路",
+      "crop_pdf_points": [
+        79.20500183105469,
+        300.8960266113281,
+        516.0708618164062,
+        456.7720031738281
+      ],
+      "file": "B2022-p10.png",
+      "families": [
+        "F13"
+      ],
+      "lesson": "每条主枝在右端映射到具体关系或输出，有向箭头与主题枝线区分。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2022-p10.png",
+      "raster_palette_samples": [
+        "#021023",
+        "#CDA477",
+        "#102037",
+        "#975753"
+      ]
+    },
+    {
+      "id": "B2022-p13",
+      "paper": "B2022",
+      "pdf_page": 13,
+      "caption": "图11 问题一(3) 思路",
+      "crop_pdf_points": [
+        79.20500183105469,
+        67.86575317382812,
+        516.07080078125,
+        242.01499938964844
+      ],
+      "file": "B2022-p13.png",
+      "families": [
+        "F13"
+      ],
+      "lesson": "上枝给优化目标，下枝给调整策略，右端输出与步骤一一对应。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2022-p13.png",
+      "raster_palette_samples": [
+        "#DD9D59",
+        "#021531",
+        "#091B35",
+        "#8B4748"
+      ]
+    },
+    {
+      "id": "B2022-p15",
+      "paper": "B2022",
+      "pdf_page": 15,
+      "caption": "图12 灰狼算法示意图",
+      "crop_pdf_points": [
+        142.70098876953125,
+        67.86940002441406,
+        452.5749206542969,
+        262.10101318359375
+      ],
+      "file": "B2022-p15.png",
+      "families": [],
+      "lesson": "机制示意补充：几何距离与搜索角色用图例识别，按实际机制单独重画。",
+      "reviewed_visual": true,
+      "role": "mechanism_context",
+      "source_image": "figures/B2022-p15.png",
+      "raster_palette_samples": [
+        "#91447A",
+        "#B0CDBD"
+      ]
+    },
+    {
+      "id": "B2022-p19",
+      "paper": "B2022",
+      "pdf_page": 19,
+      "caption": "图20 问题二思路",
+      "crop_pdf_points": [
+        90.54499816894531,
+        552.4195556640625,
+        504.732177734375,
+        747.93505859375
+      ],
+      "file": "B2022-p19.png",
+      "families": [
+        "F02",
+        "F13"
+      ],
+      "lesson": "三条主枝有平行标题，子任务内部展开；重复关系以外侧虚线表达。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2022-p19.png",
+      "raster_palette_samples": [
+        "#021531",
+        "#F03F34",
+        "#EFCB67",
+        "#353F4F",
+        "#EA9339"
+      ]
+    },
+    {
+      "id": "B2023-p04",
+      "paper": "B2023",
+      "pdf_page": 4,
+      "caption": "图2 问题一思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        257.49761962890625,
+        572.7676391601562,
+        511.4590148925781
+      ],
+      "file": "B2023-p04.png",
+      "families": [
+        "F02"
+      ],
+      "lesson": "左深色主题、右浅色一级分支、再右文本叶节点，层级对比清楚。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2023-p04.png",
+      "raster_palette_samples": [
+        "#2F80ED",
+        "#85AEEB",
+        "#BBD2F6",
+        "#1E439F",
+        "#438BED"
+      ]
+    },
+    {
+      "id": "B2023-p09",
+      "paper": "B2023",
+      "pdf_page": 9,
+      "caption": "图6 问题二思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        506.8507385253906,
+        527.410400390625,
+        727.2050170898438
+      ],
+      "file": "B2023-p09.png",
+      "families": [
+        "F02"
+      ],
+      "lesson": "同一主题的两个模型分支，叶节点保持同类参数粒度。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2023-p09.png",
+      "raster_palette_samples": [
+        "#2F80EC",
+        "#76A3E6",
+        "#C9D8F2",
+        "#2A52AC",
+        "#3A82E7"
+      ]
+    },
+    {
+      "id": "B2023-p15",
+      "paper": "B2023",
+      "pdf_page": 15,
+      "caption": "图11 问题三思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        392.0326232910156,
+        572.7676391601562,
+        637.7630004882812
+      ],
+      "file": "B2023-p15.png",
+      "families": [
+        "F02",
+        "F05"
+      ],
+      "lesson": "“可行范围—建模—求解”三分支，建模支再展开优化三要素。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2023-p15.png",
+      "raster_palette_samples": [
+        "#2F80EC",
+        "#B4CCEF",
+        "#1E4FB0",
+        "#5991E2",
+        "#2F80EE"
+      ]
+    },
+    {
+      "id": "B2023-p22",
+      "paper": "B2023",
+      "pdf_page": 22,
+      "caption": "图17 问题四思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        545.8558349609375,
+        527.410400390625,
+        741.989990234375
+      ],
+      "file": "B2023-p22.png",
+      "families": [
+        "F02"
+      ],
+      "lesson": "复杂任务分解为规则化、建模和求解，先分主枝再容纳细节。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2023-p22.png",
+      "raster_palette_samples": [
+        "#2F80ED",
+        "#81A3DE",
+        "#AAC5F1",
+        "#CEDBF6",
+        "#3F74C9"
+      ]
+    },
+    {
+      "id": "B2024-p03",
+      "paper": "B2024",
+      "pdf_page": 3,
+      "caption": "图1: 问题一流程图",
+      "crop_pdf_points": [
+        123.80799865722656,
+        542.2532958984375,
+        488.19256591796875,
+        684.3800048828125
+      ],
+      "file": "B2024-p03.png",
+      "families": [
+        "F01"
+      ],
+      "lesson": "两块虚线容器分别承载检验区间与样本上界，粗箭头明确阶段顺序。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p03.png",
+      "raster_palette_samples": [
+        "#C1CFE6",
+        "#DFD8C2"
+      ]
+    },
+    {
+      "id": "B2024-p04",
+      "paper": "B2024",
+      "pdf_page": 4,
+      "caption": "图2: 序贯抽样检验流程",
+      "crop_pdf_points": [
+        152.94699096679688,
+        212.427490234375,
+        459.0537109375,
+        479.3389892578125
+      ],
+      "file": "B2024-p04.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "纵向主干搭配右侧回路，两个条件判断对应不同结束路径。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p04.png",
+      "raster_palette_samples": [
+        "#BED8EE",
+        "#567EB8",
+        "#B8CBE5",
+        "#CEE0F1",
+        "#90AACB"
+      ]
+    },
+    {
+      "id": "B2024-p09",
+      "paper": "B2024",
+      "pdf_page": 9,
+      "caption": "图5: 问题二流程图",
+      "crop_pdf_points": [
+        80.13099670410156,
+        461.490966796875,
+        531.8710327148438,
+        585.48095703125
+      ],
+      "file": "B2024-p09.png",
+      "families": [
+        "F01"
+      ],
+      "lesson": "三个等高分区：输入决策、概率计算、决策结果；内容各自两层。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p09.png",
+      "raster_palette_samples": [
+        "#756220",
+        "#24384B",
+        "#8C8563",
+        "#E6DFCB",
+        "#D3DEEF"
+      ]
+    },
+    {
+      "id": "B2024-p10",
+      "paper": "B2024",
+      "pdf_page": 10,
+      "caption": "图6: 阶段决策过程示意图",
+      "crop_pdf_points": [
+        80.9990005493164,
+        144.9725799560547,
+        531.0022583007812,
+        347.0989990234375
+      ],
+      "file": "B2024-p10.png",
+      "families": [
+        "F11"
+      ],
+      "lesson": "正向生产流程横向铺开，回收走底部，市场反馈走上方，路径分离。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p10.png",
+      "raster_palette_samples": [
+        "#708260",
+        "#8CA9AE",
+        "#3D6B75",
+        "#BDBC97"
+      ]
+    },
+    {
+      "id": "B2024-p18",
+      "paper": "B2024",
+      "pdf_page": 18,
+      "caption": "图8: 问题三流程图",
+      "crop_pdf_points": [
+        76.4260025024414,
+        68.9999771118164,
+        535.5760498046875,
+        192.989990234375
+      ],
+      "file": "B2024-p18.png",
+      "families": [
+        "F01"
+      ],
+      "lesson": "沿用三阶段骨架表达多工序推广，分区和箭头的位置保持稳定。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p18.png",
+      "raster_palette_samples": [
+        "#74611F",
+        "#233648",
+        "#8A866C",
+        "#D3DEEF",
+        "#E6DFCB"
+      ]
+    },
+    {
+      "id": "B2024-p23",
+      "paper": "B2024",
+      "pdf_page": 23,
+      "caption": "图9: 霜冰优化算法流程图",
+      "crop_pdf_points": [
+        145.04901123046875,
+        431.57171630859375,
+        466.9508361816406,
+        659.8729858398438
+      ],
+      "file": "B2024-p23.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "算法步骤先形成环形主干，停止判断从外侧退出，回路方向明确。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p23.png",
+      "raster_palette_samples": [
+        "#BED8EE",
+        "#90ACDD",
+        "#B5C8E8",
+        "#2D5B87",
+        "#ADCCE8"
+      ]
+    },
+    {
+      "id": "B2024-p25",
+      "paper": "B2024",
+      "pdf_page": 25,
+      "caption": "图12: 问题四思路",
+      "crop_pdf_points": [
+        101.84700012207031,
+        547.0797729492188,
+        510.15399169921875,
+        679.9819946289062
+      ],
+      "file": "B2024-p25.png",
+      "families": [
+        "F01"
+      ],
+      "lesson": "三阶段因果链用分区内两层结构，信息变化由阶段间箭头表达。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/B2024-p25.png",
+      "raster_palette_samples": [
+        "#75601A",
+        "#26354E",
+        "#A7A285",
+        "#E6DFCA"
+      ]
+    },
+    {
+      "id": "C2020-p04",
+      "paper": "C2020",
+      "pdf_page": 4,
+      "caption": "图4­1 问题一思维导图",
+      "crop_pdf_points": [
+        106.16000366210938,
+        67.865966796875,
+        489.1165771484375,
+        305.57000732421875
+      ],
+      "file": "C2020-p04.png",
+      "families": [
+        "F02"
+      ],
+      "lesson": "“准备—建模—求解分析”三主枝，叶节点长度随信息量分配。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2020-p04.png",
+      "raster_palette_samples": [
+        "#73A2C0",
+        "#C1D9E6",
+        "#8AB2CD",
+        "#F4E6CE"
+      ]
+    },
+    {
+      "id": "C2020-p07",
+      "paper": "C2020",
+      "pdf_page": 7,
+      "caption": "图4­3 评价目标树",
+      "crop_pdf_points": [
+        127.01400756835938,
+        67.86570739746094,
+        468.26171875,
+        324.0639953613281
+      ],
+      "file": "C2020-p07.png",
+      "families": [
+        "F06"
+      ],
+      "lesson": "指标按目标—维度—细项分层；父节点置于子树中心。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2020-p07.png",
+      "raster_palette_samples": [
+        "#DAE8FC",
+        "#D9E8FC",
+        "#E7D08B",
+        "#EDDEB4"
+      ]
+    },
+    {
+      "id": "C2020-p22",
+      "paper": "C2020",
+      "pdf_page": 22,
+      "caption": "图6­3 目标评价树改进",
+      "crop_pdf_points": [
+        135.89801025390625,
+        461.3836364746094,
+        459.3777160644531,
+        606.281005859375
+      ],
+      "file": "C2020-p22.png",
+      "families": [
+        "F06"
+      ],
+      "lesson": "扩充指标时增大对应子树空间，叶节点保留清楚的父节点。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2020-p22.png",
+      "raster_palette_samples": [
+        "#DAE8FC",
+        "#EADEC3",
+        "#F8CECC",
+        "#D9E8FC"
+      ]
+    },
+    {
+      "id": "C2021-p03",
+      "paper": "C2021",
+      "pdf_page": 3,
+      "caption": "图2 问题一思路图",
+      "crop_pdf_points": [
+        135.89801025390625,
+        616.5189208984375,
+        459.3777160644531,
+        746.7730102539062
+      ],
+      "file": "C2021-p03.png",
+      "families": [
+        "F03"
+      ],
+      "lesson": "确定指标后分叉为三个评价维度，权重作为辅助输入接入。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p03.png",
+      "raster_palette_samples": [
+        "#F09709",
+        "#339933",
+        "#D90073",
+        "#1EA1DE",
+        "#5CB5B3"
+      ]
+    },
+    {
+      "id": "C2021-p05",
+      "paper": "C2021",
+      "pdf_page": 5,
+      "caption": "图9 绝对中位差算法思路图",
+      "crop_pdf_points": [
+        203.93099975585938,
+        449.3428955078125,
+        391.34600830078125,
+        643.0789794921875
+      ],
+      "file": "C2021-p05.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "统计计算按依赖顺序连接，计算量之间的关系紧邻操作框。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p05.png",
+      "raster_palette_samples": [
+        "#F09709",
+        "#D1008B",
+        "#2F9A50",
+        "#A201FF",
+        "#1AA1E2"
+      ]
+    },
+    {
+      "id": "C2021-p09",
+      "paper": "C2021",
+      "pdf_page": 9,
+      "caption": "图11 多层目标评价树图",
+      "crop_pdf_points": [
+        135.89801025390625,
+        333.4166259765625,
+        459.3777160644531,
+        468.92999267578125
+      ],
+      "file": "C2021-p09.png",
+      "families": [
+        "F06"
+      ],
+      "lesson": "目标树三个一级维度同层对齐，底层指标分别挂接。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p09.png",
+      "raster_palette_samples": [
+        "#8F00E3",
+        "#168DC7",
+        "#D48408",
+        "#0AC9C9",
+        "#AEBBCB"
+      ]
+    },
+    {
+      "id": "C2021-p12",
+      "paper": "C2021",
+      "pdf_page": 12,
+      "caption": "图16 问题二思路图",
+      "crop_pdf_points": [
+        147.23800659179688,
+        509.86572265625,
+        448.0390930175781,
+        682.2429809570312
+      ],
+      "file": "C2021-p12.png",
+      "families": [
+        "F03",
+        "F02"
+      ],
+      "lesson": "多条任务链共享问题起点，分类支路细分后汇合，层级清楚。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p12.png",
+      "raster_palette_samples": [
+        "#2D8830",
+        "#168DC7",
+        "#D90073",
+        "#FAE7D9",
+        "#CD850F"
+      ]
+    },
+    {
+      "id": "C2021-p13",
+      "paper": "C2021",
+      "pdf_page": 13,
+      "caption": "图17 K­means++ 聚类算法流程图",
+      "crop_pdf_points": [
+        174.44900512695312,
+        329.6268310546875,
+        420.82696533203125,
+        633.9210205078125
+      ],
+      "file": "C2021-p13.png",
+      "families": [
+        "F09",
+        "F04"
+      ],
+      "lesson": "主干之外加改进区与文字指示，改进范围只圈相关初始化步骤。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p13.png",
+      "raster_palette_samples": [
+        "#D90073",
+        "#339933",
+        "#F0970A",
+        "#1CA0DB",
+        "#AE01DF"
+      ]
+    },
+    {
+      "id": "C2021-p20",
+      "paper": "C2021",
+      "pdf_page": 20,
+      "caption": "图23 蚁狮算法流程图",
+      "crop_pdf_points": [
+        158.572998046875,
+        67.880126953125,
+        436.7024230957031,
+        435.14801025390625
+      ],
+      "file": "C2021-p20.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "纵长算法可区分内层更新与外层终止两条回路，PPT宜拆解或横向重排。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p20.png",
+      "raster_palette_samples": [
+        "#D90073",
+        "#1BA0E1",
+        "#55AC72",
+        "#E08D39",
+        "#BE0DB6"
+      ]
+    },
+    {
+      "id": "C2021-p21",
+      "paper": "C2021",
+      "pdf_page": 21,
+      "caption": "图26 问题三思路图",
+      "crop_pdf_points": [
+        135.89801025390625,
+        284.0113525390625,
+        459.3777160644531,
+        396.7139892578125
+      ],
+      "file": "C2021-p21.png",
+      "families": [
+        "F03",
+        "F05"
+      ],
+      "lesson": "中间并列约束作为建模输入，汇入模型修订和优化模块。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2021-p21.png",
+      "raster_palette_samples": [
+        "#F09709",
+        "#339933",
+        "#D90073",
+        "#1CA0DE",
+        "#D3C79B"
+      ]
+    },
+    {
+      "id": "C2022-p04",
+      "paper": "C2022",
+      "pdf_page": 4,
+      "caption": "图2 问题一思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        215.18519592285156,
+        550.0889892578125,
+        423.260009765625
+      ],
+      "file": "C2022-p04.png",
+      "families": [
+        "F01",
+        "F03"
+      ],
+      "lesson": "流水线按阶段浅底分区，分区内部保留子步骤，辅助信息从外围接入。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p04.png",
+      "raster_palette_samples": [
+        "#ADD7DF",
+        "#FFF2CD",
+        "#FEDF80",
+        "#FADAB8",
+        "#CCE9C0"
+      ]
+    },
+    {
+      "id": "C2022-p12",
+      "paper": "C2022",
+      "pdf_page": 12,
+      "caption": "图6 基准化匹配流程图",
+      "crop_pdf_points": [
+        113.22000122070312,
+        545.302978515625,
+        482.0569152832031,
+        657.166015625
+      ],
+      "file": "C2022-p12.png",
+      "families": [
+        "F04"
+      ],
+      "lesson": "两层判断与变量更新构成扫描回路，出口标签决定控制流。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p12.png",
+      "raster_palette_samples": [
+        "#FCE6D4",
+        "#CEE8EF",
+        "#D1EBB4",
+        "#FDF2D0",
+        "#FDE2AF"
+      ]
+    },
+    {
+      "id": "C2022-p15",
+      "paper": "C2022",
+      "pdf_page": 15,
+      "caption": "图8 问题二思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        115.84628295898438,
+        527.410400390625,
+        282.6629943847656
+      ],
+      "file": "C2022-p15.png",
+      "families": [
+        "F01",
+        "F09"
+      ],
+      "lesson": "主流程加权重调节和敏感性分析，外围辅助线解释具体改动来源。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p15.png",
+      "raster_palette_samples": [
+        "#FFF2CD",
+        "#DFF1CC",
+        "#FEDF80",
+        "#BBE295",
+        "#A1D4DE"
+      ]
+    },
+    {
+      "id": "C2022-p17",
+      "paper": "C2022",
+      "pdf_page": 17,
+      "caption": "图9 基于加权距离的K-Means++ 算法流程图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        177.95361328125,
+        527.410400390625,
+        329.072998046875
+      ],
+      "file": "C2022-p17.png",
+      "families": [
+        "F09",
+        "F04"
+      ],
+      "lesson": "横向折返流程把改进块与基础算法块分开，保留整体算法依赖。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p17.png",
+      "raster_palette_samples": [
+        "#FEEFBE",
+        "#D1EBB4",
+        "#CEE8EB",
+        "#C4B588",
+        "#F9DB87"
+      ]
+    },
+    {
+      "id": "C2022-p21",
+      "paper": "C2022",
+      "pdf_page": 21,
+      "caption": "图16 古代玻璃制品分类图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        570.5986328125,
+        527.410400390625,
+        682.155029296875
+      ],
+      "file": "C2022-p21.png",
+      "families": [
+        "F06"
+      ],
+      "lesson": "分类树按总类—大类—亚类展开，类别名处在同一水平层。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p21.png",
+      "raster_palette_samples": [
+        "#FEE79D",
+        "#D0CAE5",
+        "#C5E7A1",
+        "#FEECB3",
+        "#FEE79F"
+      ]
+    },
+    {
+      "id": "C2022-p24",
+      "paper": "C2022",
+      "pdf_page": 24,
+      "caption": "图20 问题三思路图",
+      "crop_pdf_points": [
+        67.86599731445312,
+        135.71731567382812,
+        527.410400390625,
+        240.1300048828125
+      ],
+      "file": "C2022-p24.png",
+      "families": [
+        "F01",
+        "F03"
+      ],
+      "lesson": "分类建模与求解分区，末端分成两类输出并汇入敏感性分析。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p24.png",
+      "raster_palette_samples": [
+        "#FFF2CD",
+        "#A4D5E0",
+        "#FEE188",
+        "#E7C6C3",
+        "#EAD4C3"
+      ]
+    },
+    {
+      "id": "C2022-p25",
+      "paper": "C2022",
+      "pdf_page": 25,
+      "caption": "图21 K 折交叉验证示意图",
+      "crop_pdf_points": [
+        90.54499816894531,
+        268.6187744140625,
+        504.732177734375,
+        514.1069946289062
+      ],
+      "file": "C2022-p25.png",
+      "families": [
+        "F10"
+      ],
+      "lesson": "矩阵显示每轮验证子集轮换，训练/验证通过文字与色块共同区分。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p25.png",
+      "raster_palette_samples": [
+        "#265278",
+        "#4089C5",
+        "#5F9FD7",
+        "#A4C1D8",
+        "#7EB2E0"
+      ]
+    },
+    {
+      "id": "C2022-p27",
+      "paper": "C2022",
+      "pdf_page": 27,
+      "caption": "图22 问题四思路图",
+      "crop_pdf_points": [
+        90.54499816894531,
+        492.51776123046875,
+        504.73223876953125,
+        603.8410034179688
+      ],
+      "file": "C2022-p27.png",
+      "families": [
+        "F01",
+        "F08"
+      ],
+      "lesson": "宏观与微观分析分层排布，右端分别给关联与差异输出。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2022-p27.png",
+      "raster_palette_samples": [
+        "#FFF2CD",
+        "#EAC6C3",
+        "#A4D5E3",
+        "#FDE18B",
+        "#C6E7BD"
+      ]
+    },
+    {
+      "id": "C2023-p02",
+      "paper": "C2023",
+      "pdf_page": 2,
+      "caption": "图1 商超补货与定价策略",
+      "crop_pdf_points": [
+        99.1520004272461,
+        338.7786865234375,
+        496.1250915527344,
+        547.7210083007812
+      ],
+      "file": "C2023-p02.png",
+      "families": [
+        "F06",
+        "F02"
+      ],
+      "lesson": "概念树先分限制和策略，再细分具体因素，同层位置形成视觉层级。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2023-p02.png",
+      "raster_palette_samples": [
+        "#192266",
+        "#FA8254",
+        "#FDAF38",
+        "#F3CDB2",
+        "#B18265"
+      ]
+    },
+    {
+      "id": "C2023-p04",
+      "paper": "C2023",
+      "pdf_page": 4,
+      "caption": "图2 问题一流程图",
+      "crop_pdf_points": [
+        85.87999725341797,
+        254.91610717773438,
+        509.396484375,
+        499.20599365234375
+      ],
+      "file": "C2023-p04.png",
+      "families": [
+        "F03",
+        "F02"
+      ],
+      "lesson": "按品类/单品分双支，支内再分分布/关系，虚线区域界定子分析任务。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2023-p04.png",
+      "raster_palette_samples": [
+        "#E08E6D",
+        "#192266",
+        "#745961",
+        "#EABC82",
+        "#EFD5BB"
+      ]
+    },
+    {
+      "id": "C2023-p14",
+      "paper": "C2023",
+      "pdf_page": 14,
+      "caption": "图11 问题二流程图",
+      "crop_pdf_points": [
+        126.0260009765625,
+        274.7828674316406,
+        469.25006103515625,
+        464.8760070800781
+      ],
+      "file": "C2023-p14.png",
+      "families": [
+        "F07"
+      ],
+      "lesson": "中心决策模块汇集预测、回归和约束；输入来源分区，端口对应依赖。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2023-p14.png",
+      "raster_palette_samples": [
+        "#F4B384",
+        "#C55B0B",
+        "#4473C5",
+        "#A9CC9D",
+        "#98ACCF"
+      ]
+    },
+    {
+      "id": "C2023-p25",
+      "paper": "C2023",
+      "pdf_page": 25,
+      "caption": "图17 评价体系",
+      "crop_pdf_points": [
+        75.40599822998047,
+        135.26438903808594,
+        519.8710327148438,
+        271.6109924316406
+      ],
+      "file": "C2023-p25.png",
+      "families": [
+        "F06"
+      ],
+      "lesson": "一层多指标树适合概览，指标多时通过布局与名称维持可扫读性。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2023-p25.png",
+      "raster_palette_samples": [
+        "#466AFF",
+        "#F6A14C",
+        "#00BB7B",
+        "#F94037",
+        "#F3D41B"
+      ]
+    },
+    {
+      "id": "C2023-p30",
+      "paper": "C2023",
+      "pdf_page": 30,
+      "caption": "图21 问题四流程图",
+      "crop_pdf_points": [
+        86.31600189208984,
+        67.86538696289062,
+        508.95965576171875,
+        234.76199340820312
+      ],
+      "file": "C2023-p30.png",
+      "families": [
+        "F13"
+      ],
+      "lesson": "左主题向右分三主枝，叶端解释变量，再以箭头映射到决策模型。",
+      "reviewed_visual": true,
+      "role": "structure_reference",
+      "source_image": "figures/C2023-p30.png",
+      "raster_palette_samples": [
+        "#192266",
+        "#F1F4D6",
+        "#FFAF35",
+        "#FA8456",
+        "#B9CA2B"
+      ]
+    }
+  ]
+}

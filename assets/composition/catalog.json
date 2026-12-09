@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "source": "Onsite source reviewed 2026-11-16",
+  "patterns": [
+    {
+      "id": "L01",
+      "source_pages": [
+        3
+      ],
+      "source_region": "left",
+      "function": "add_explainer_loop",
+      "use": "开放式逐项讲解与真实循环更新",
+      "inputs": [
+        "area",
+        "stages[{title,bullets}]"
+      ],
+      "signature": [
+        "underlined-blue-heading",
+        "square-bullet-indent",
+        "native-down-arrow",
+        "outer-feedback-curve"
+      ],
+      "gallery_slide": 1,
+      "preview": "previews/L01.png"
+    },
+    {
+      "id": "L02",
+      "source_pages": [
+        3
+      ],
+      "source_region": "right",
+      "function": "add_overview_zoom",
+      "use": "总体定位、真实选区与局部放大",
+      "inputs": [
+        "area",
+        "overview{image,roi}",
+        "zoom{image}",
+        "left{title,bullets,badge}",
+        "right{title,bullets,badge}"
+      ],
+      "signature": [
+        "overview-roi",
+        "dashed-magnification-leaders",
+        "central-evidence",
+        "two-flanking-panels"
+      ],
+      "gallery_slide": 2,
+      "preview": "previews/L02.png"
+    },
+    {
+      "id": "L03",
+      "source_pages": [
+        4
+      ],
+      "function": "add_problem_response",
+      "use": "上下多图的问题与对策逐列对应",
+      "inputs": [
+        "area",
+        "rows[{label,claim,figures[{image,caption,fit?}]}]"
+      ],
+      "signature": [
+        "vertical-row-label",
+        "dashed-row-region",
+        "aligned-caption-ribbon",
+        "red-claim-on-white"
+      ],
+      "gallery_slide": 3,
+      "preview": "previews/L03.png"
+    },
+    {
+      "id": "L04",
+      "source_pages": [
+        9
+      ],
+      "function": "add_overview_details",
+      "use": "一张总图与同序分模块讲解",
+      "inputs": [
+        "area",
+        "overview{image}",
+        "details[{title,body}]"
+      ],
+      "signature": [
+        "dominant-overview",
+        "unboxed-explanations",
+        "same-names-and-order"
+      ],
+      "gallery_slide": 4,
+      "preview": "previews/L04.png"
+    },
+    {
+      "id": "L05",
+      "source_pages": [
+        10,
+        11
+      ],
+      "function": "add_method_rows",
+      "use": "同构上下机制行、短步骤与局部证据",
+      "inputs": [
+        "area",
+        "rows[{title,steps,claim,image}]"
+      ],
+      "signature": [
+        "numbered-explanation-steps",
+        "matching-row-structure",
+        "local-evidence-region"
+      ],
+      "gallery_slide": 5,
+      "preview": "previews/L05.png"
+    },
+    {
+      "id": "L06",
+      "source_pages": [
+        17
+      ],
+      "function": "add_case_evidence",
+      "use": "案例四宫格与集中机制或统计证据",
+      "inputs": [
+        "area",
+        "cases[4]{image,caption}",
+        "evidence{title,image}"
+      ],
+      "signature": [
+        "four-case-grid",
+        "consistent-captions",
+        "separate-evidence-panel"
+      ],
+      "gallery_slide": 6,
+      "preview": "previews/L06.png"
+    }
+  ]
+}

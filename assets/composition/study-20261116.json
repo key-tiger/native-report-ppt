@@ -1,0 +1,782 @@
+{
+  "date": "2026-11-16",
+  "task": "重新学习讲解结构、方框箭头美化、多图布局、论文流程与思维导图，并保存可迁移资源",
+  "template_scope": {
+    "decks": [
+      {
+        "file": "D:\\Desktop\\AI\\ppt\\汇报ppt模板\\Onsite第五赛道答辩v2-熊宸.pptx",
+        "sha256": "bb39ba82fe09cc138414fd12f148187ed550a5f718249f1511a686e0fafb09e7",
+        "pages": 22
+      }
+    ],
+    "slides_visually_reviewed": 22,
+    "contact_sheets": [
+      "source-pages/ppt-contact-1.jpg",
+      "source-pages/ppt-contact-2.jpg",
+      "source-pages/ppt-contact-3.jpg",
+      "source-pages/ppt-contact-4.jpg",
+      "source-pages/ppt-contact-5.jpg",
+      "source-pages/ppt-contact-6.jpg"
+    ],
+    "original_slide_images": [
+      "source-pages/p01.png",
+      "source-pages/p02.png",
+      "source-pages/p03.png",
+      "source-pages/p04.png",
+      "source-pages/p05.png",
+      "source-pages/p06.png",
+      "source-pages/p07.png",
+      "source-pages/p08.png",
+      "source-pages/p09.png",
+      "source-pages/p10.png",
+      "source-pages/p11.png",
+      "source-pages/p12.png",
+      "source-pages/p13.png",
+      "source-pages/p14.png",
+      "source-pages/p15.png",
+      "source-pages/p16.png",
+      "source-pages/p17.png",
+      "source-pages/p18.png",
+      "source-pages/p19.png",
+      "source-pages/p20.png",
+      "source-pages/p21.png",
+      "source-pages/p22.png"
+    ],
+    "evidence": "All 22 pages rendered fresh and reviewed in six 2x2 contact sheets; P3/P4 object geometry inspected. Source native arrow XML extracted."
+  },
+  "paper_scope": {
+    "archive": "优秀论文.zip",
+    "archive_sha256": "ebac4f974ea7074403ee11e04afb26ab18344b236f170e5df7e5d568115f5d66",
+    "papers": [
+      {
+        "id": "A2021",
+        "file": "A2021.pdf",
+        "pages": 35,
+        "sha256": "fae8a59d928b7ace7de8a26e48bf9b85061e4bc149e95cb224915749c1050278",
+        "matches_previous": true
+      },
+      {
+        "id": "A2023",
+        "file": "A2023.pdf",
+        "pages": 48,
+        "sha256": "f0330fcbf1b8ef45b517bd8a10b792a7cbbb08eecc6d8f8ed70c10993c10fbba",
+        "matches_previous": true
+      },
+      {
+        "id": "B2020",
+        "file": "B2020.pdf",
+        "pages": 72,
+        "sha256": "656b0ec8264a1581ccf593cae1e96b6dde2146a532c65a5677f52634df045638",
+        "matches_previous": true
+      },
+      {
+        "id": "B2021",
+        "file": "B2021.pdf",
+        "pages": 37,
+        "sha256": "e7f697a7baceb249c3250754d9b1e2c936cf0f62b5fc4a8e56a1de3315d60f23",
+        "matches_previous": true
+      },
+      {
+        "id": "B2022",
+        "file": "B2022.pdf",
+        "pages": 27,
+        "sha256": "20a1ea95fa067965fbf6b985dca6fe80ea69e9688f56bcb09ade6b90af693d6c",
+        "matches_previous": true
+      },
+      {
+        "id": "B2023",
+        "file": "B2023.pdf",
+        "pages": 45,
+        "sha256": "fd612bca874b435859ead5abf966fa53f2837a2e8e63a623726042dc1352466d",
+        "matches_previous": true
+      },
+      {
+        "id": "B2024",
+        "file": "B2024.pdf",
+        "pages": 50,
+        "sha256": "ae666c82b89aded55b4d73aa80dfc0b44cec75f59c577db353c7fc25a5249f72",
+        "matches_previous": true
+      },
+      {
+        "id": "C2020",
+        "file": "C2020.pdf",
+        "pages": 87,
+        "sha256": "de439192b29445fea26d71633dcb777d62c7bb241ced0ea8bd97533480041e20",
+        "matches_previous": true
+      },
+      {
+        "id": "C2021",
+        "file": "C2021.pdf",
+        "pages": 51,
+        "sha256": "44868096242171a6cc103de59669c01244d485efbc9dd5630076bfa6c569fe35",
+        "matches_previous": true
+      },
+      {
+        "id": "C2022",
+        "file": "C2022.pdf",
+        "pages": 67,
+        "sha256": "28c8357bfc4e0909da5588619ebb5df0fa55c6abab8a42025399df0f609ea3e1",
+        "matches_previous": true
+      },
+      {
+        "id": "C2023",
+        "file": "C2023.pdf",
+        "pages": 87,
+        "sha256": "0477c58c8fd0e06a18ea08ead55626fabc3a37a509e51b00f4e80c46528b63f1",
+        "matches_previous": true
+      }
+    ],
+    "pdf_pages_text_and_captions_scanned": 606,
+    "related_figures_visually_reviewed": 53,
+    "new_candidate_pages": 0,
+    "contact_sheets": [
+      "../paper-flow/figures/contact-1.jpg",
+      "../paper-flow/figures/contact-2.jpg",
+      "../paper-flow/figures/contact-3.jpg",
+      "../paper-flow/figures/contact-4.jpg",
+      "../paper-flow/figures/contact-5.jpg",
+      "../paper-flow/figures/contact-6.jpg",
+      "../paper-flow/figures/contact-7.jpg",
+      "../paper-flow/figures/contact-8.jpg",
+      "../paper-flow/figures/contact-9.jpg"
+    ],
+    "figures": [
+      {
+        "id": "A2021-p08",
+        "paper": "A2021",
+        "pdf_page": 8,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/A2021-p08.png",
+        "lesson": "横向主干配外侧回路，判断出口的“是/否”贴近实际分支。"
+      },
+      {
+        "id": "A2021-p13",
+        "paper": "A2021",
+        "pdf_page": 13,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/A2021-p13.png",
+        "lesson": "两行折返压缩长算法，回路沿外侧返回更新节点。"
+      },
+      {
+        "id": "A2023-p04",
+        "paper": "A2023",
+        "pdf_page": 4,
+        "families": [
+          "F08",
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/A2023-p04.png",
+        "lesson": "中心主题两侧分别展开建模与求解，分区容纳同类叶节点。"
+      },
+      {
+        "id": "A2023-p14",
+        "paper": "A2023",
+        "pdf_page": 14,
+        "families": [
+          "F02",
+          "F05"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/A2023-p14.png",
+        "lesson": "右展三主枝，优化主枝细分为目标、变量、约束和二步优化。"
+      },
+      {
+        "id": "A2023-p20",
+        "paper": "A2023",
+        "pdf_page": 20,
+        "families": [
+          "F02",
+          "F05"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/A2023-p20.png",
+        "lesson": "复用同一问题结构时保持节点层级和分组位置对应。"
+      },
+      {
+        "id": "B2020-p03",
+        "paper": "B2020",
+        "pdf_page": 3,
+        "families": [
+          "F05"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2020-p03.png",
+        "lesson": "目标、变量、约束左侧聚合，再指向求解器与求解策略。"
+      },
+      {
+        "id": "B2020-p09",
+        "paper": "B2020",
+        "pdf_page": 9,
+        "families": [
+          "F07",
+          "F01"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2020-p09.png",
+        "lesson": "总览与局部决策用虚线范围区分，短期/长期目标并列。"
+      },
+      {
+        "id": "B2020-p12",
+        "paper": "B2020",
+        "pdf_page": 12,
+        "families": [
+          "F06",
+          "F13"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2020-p12.png",
+        "lesson": "两阶段目标用分隔线区分，各阶段内按条件展开策略树。"
+      },
+      {
+        "id": "B2020-p14",
+        "paper": "B2020",
+        "pdf_page": 14,
+        "families": [],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2020-p14.png",
+        "lesson": "机制示意补充：动作位置与效用值对应，用于解释决策选择；不单独归为流程模板。"
+      },
+      {
+        "id": "B2021-p03",
+        "paper": "B2021",
+        "pdf_page": 3,
+        "families": [
+          "F08"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2021-p03.png",
+        "lesson": "中心主题分配数据来源和理论依据，外侧辅助箭头标注理论支撑与验证。"
+      },
+      {
+        "id": "B2021-p09",
+        "paper": "B2021",
+        "pdf_page": 9,
+        "families": [
+          "F08",
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2021-p09.png",
+        "lesson": "左右信息量不同，按内容占位；分组框收纳对照条件与检验。"
+      },
+      {
+        "id": "B2021-p13",
+        "paper": "B2021",
+        "pdf_page": 13,
+        "families": [
+          "F12"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2021-p13.png",
+        "lesson": "同层节点按列对齐，层名在底部，输入输出符号紧邻层边缘。"
+      },
+      {
+        "id": "B2021-p15",
+        "paper": "B2021",
+        "pdf_page": 15,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2021-p15.png",
+        "lesson": "参数更新、停止判断与最终输出形成清晰回路，避免判断条件写成操作名。"
+      },
+      {
+        "id": "B2021-p16",
+        "paper": "B2021",
+        "pdf_page": 16,
+        "families": [
+          "F05",
+          "F08"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2021-p16.png",
+        "lesson": "问题主题连接优化要素和算法改动，交叉依赖宜移到外侧并加标签。"
+      },
+      {
+        "id": "B2022-p04",
+        "paper": "B2022",
+        "pdf_page": 4,
+        "families": [
+          "F02",
+          "F13"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2022-p04.png",
+        "lesson": "少量粗主枝配无框短标签，叶端说明几何步骤的落点。"
+      },
+      {
+        "id": "B2022-p10",
+        "paper": "B2022",
+        "pdf_page": 10,
+        "families": [
+          "F13"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2022-p10.png",
+        "lesson": "每条主枝在右端映射到具体关系或输出，有向箭头与主题枝线区分。"
+      },
+      {
+        "id": "B2022-p13",
+        "paper": "B2022",
+        "pdf_page": 13,
+        "families": [
+          "F13"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2022-p13.png",
+        "lesson": "上枝给优化目标，下枝给调整策略，右端输出与步骤一一对应。"
+      },
+      {
+        "id": "B2022-p15",
+        "paper": "B2022",
+        "pdf_page": 15,
+        "families": [],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2022-p15.png",
+        "lesson": "机制示意补充：几何距离与搜索角色用图例识别，按实际机制单独重画。"
+      },
+      {
+        "id": "B2022-p19",
+        "paper": "B2022",
+        "pdf_page": 19,
+        "families": [
+          "F02",
+          "F13"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2022-p19.png",
+        "lesson": "三条主枝有平行标题，子任务内部展开；重复关系以外侧虚线表达。"
+      },
+      {
+        "id": "B2023-p04",
+        "paper": "B2023",
+        "pdf_page": 4,
+        "families": [
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2023-p04.png",
+        "lesson": "左深色主题、右浅色一级分支、再右文本叶节点，层级对比清楚。"
+      },
+      {
+        "id": "B2023-p09",
+        "paper": "B2023",
+        "pdf_page": 9,
+        "families": [
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2023-p09.png",
+        "lesson": "同一主题的两个模型分支，叶节点保持同类参数粒度。"
+      },
+      {
+        "id": "B2023-p15",
+        "paper": "B2023",
+        "pdf_page": 15,
+        "families": [
+          "F02",
+          "F05"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2023-p15.png",
+        "lesson": "“可行范围—建模—求解”三分支，建模支再展开优化三要素。"
+      },
+      {
+        "id": "B2023-p22",
+        "paper": "B2023",
+        "pdf_page": 22,
+        "families": [
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2023-p22.png",
+        "lesson": "复杂任务分解为规则化、建模和求解，先分主枝再容纳细节。"
+      },
+      {
+        "id": "B2024-p03",
+        "paper": "B2024",
+        "pdf_page": 3,
+        "families": [
+          "F01"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p03.png",
+        "lesson": "两块虚线容器分别承载检验区间与样本上界，粗箭头明确阶段顺序。"
+      },
+      {
+        "id": "B2024-p04",
+        "paper": "B2024",
+        "pdf_page": 4,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p04.png",
+        "lesson": "纵向主干搭配右侧回路，两个条件判断对应不同结束路径。"
+      },
+      {
+        "id": "B2024-p09",
+        "paper": "B2024",
+        "pdf_page": 9,
+        "families": [
+          "F01"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p09.png",
+        "lesson": "三个等高分区：输入决策、概率计算、决策结果；内容各自两层。"
+      },
+      {
+        "id": "B2024-p10",
+        "paper": "B2024",
+        "pdf_page": 10,
+        "families": [
+          "F11"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p10.png",
+        "lesson": "正向生产流程横向铺开，回收走底部，市场反馈走上方，路径分离。"
+      },
+      {
+        "id": "B2024-p18",
+        "paper": "B2024",
+        "pdf_page": 18,
+        "families": [
+          "F01"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p18.png",
+        "lesson": "沿用三阶段骨架表达多工序推广，分区和箭头的位置保持稳定。"
+      },
+      {
+        "id": "B2024-p23",
+        "paper": "B2024",
+        "pdf_page": 23,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p23.png",
+        "lesson": "算法步骤先形成环形主干，停止判断从外侧退出，回路方向明确。"
+      },
+      {
+        "id": "B2024-p25",
+        "paper": "B2024",
+        "pdf_page": 25,
+        "families": [
+          "F01"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/B2024-p25.png",
+        "lesson": "三阶段因果链用分区内两层结构，信息变化由阶段间箭头表达。"
+      },
+      {
+        "id": "C2020-p04",
+        "paper": "C2020",
+        "pdf_page": 4,
+        "families": [
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2020-p04.png",
+        "lesson": "“准备—建模—求解分析”三主枝，叶节点长度随信息量分配。"
+      },
+      {
+        "id": "C2020-p07",
+        "paper": "C2020",
+        "pdf_page": 7,
+        "families": [
+          "F06"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2020-p07.png",
+        "lesson": "指标按目标—维度—细项分层；父节点置于子树中心。"
+      },
+      {
+        "id": "C2020-p22",
+        "paper": "C2020",
+        "pdf_page": 22,
+        "families": [
+          "F06"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2020-p22.png",
+        "lesson": "扩充指标时增大对应子树空间，叶节点保留清楚的父节点。"
+      },
+      {
+        "id": "C2021-p03",
+        "paper": "C2021",
+        "pdf_page": 3,
+        "families": [
+          "F03"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p03.png",
+        "lesson": "确定指标后分叉为三个评价维度，权重作为辅助输入接入。"
+      },
+      {
+        "id": "C2021-p05",
+        "paper": "C2021",
+        "pdf_page": 5,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p05.png",
+        "lesson": "统计计算按依赖顺序连接，计算量之间的关系紧邻操作框。"
+      },
+      {
+        "id": "C2021-p09",
+        "paper": "C2021",
+        "pdf_page": 9,
+        "families": [
+          "F06"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p09.png",
+        "lesson": "目标树三个一级维度同层对齐，底层指标分别挂接。"
+      },
+      {
+        "id": "C2021-p12",
+        "paper": "C2021",
+        "pdf_page": 12,
+        "families": [
+          "F03",
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p12.png",
+        "lesson": "多条任务链共享问题起点，分类支路细分后汇合，层级清楚。"
+      },
+      {
+        "id": "C2021-p13",
+        "paper": "C2021",
+        "pdf_page": 13,
+        "families": [
+          "F09",
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p13.png",
+        "lesson": "主干之外加改进区与文字指示，改进范围只圈相关初始化步骤。"
+      },
+      {
+        "id": "C2021-p20",
+        "paper": "C2021",
+        "pdf_page": 20,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p20.png",
+        "lesson": "纵长算法可区分内层更新与外层终止两条回路，PPT宜拆解或横向重排。"
+      },
+      {
+        "id": "C2021-p21",
+        "paper": "C2021",
+        "pdf_page": 21,
+        "families": [
+          "F03",
+          "F05"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2021-p21.png",
+        "lesson": "中间并列约束作为建模输入，汇入模型修订和优化模块。"
+      },
+      {
+        "id": "C2022-p04",
+        "paper": "C2022",
+        "pdf_page": 4,
+        "families": [
+          "F01",
+          "F03"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p04.png",
+        "lesson": "流水线按阶段浅底分区，分区内部保留子步骤，辅助信息从外围接入。"
+      },
+      {
+        "id": "C2022-p12",
+        "paper": "C2022",
+        "pdf_page": 12,
+        "families": [
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p12.png",
+        "lesson": "两层判断与变量更新构成扫描回路，出口标签决定控制流。"
+      },
+      {
+        "id": "C2022-p15",
+        "paper": "C2022",
+        "pdf_page": 15,
+        "families": [
+          "F01",
+          "F09"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p15.png",
+        "lesson": "主流程加权重调节和敏感性分析，外围辅助线解释具体改动来源。"
+      },
+      {
+        "id": "C2022-p17",
+        "paper": "C2022",
+        "pdf_page": 17,
+        "families": [
+          "F09",
+          "F04"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p17.png",
+        "lesson": "横向折返流程把改进块与基础算法块分开，保留整体算法依赖。"
+      },
+      {
+        "id": "C2022-p21",
+        "paper": "C2022",
+        "pdf_page": 21,
+        "families": [
+          "F06"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p21.png",
+        "lesson": "分类树按总类—大类—亚类展开，类别名处在同一水平层。"
+      },
+      {
+        "id": "C2022-p24",
+        "paper": "C2022",
+        "pdf_page": 24,
+        "families": [
+          "F01",
+          "F03"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p24.png",
+        "lesson": "分类建模与求解分区，末端分成两类输出并汇入敏感性分析。"
+      },
+      {
+        "id": "C2022-p25",
+        "paper": "C2022",
+        "pdf_page": 25,
+        "families": [
+          "F10"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p25.png",
+        "lesson": "矩阵显示每轮验证子集轮换，训练/验证通过文字与色块共同区分。"
+      },
+      {
+        "id": "C2022-p27",
+        "paper": "C2022",
+        "pdf_page": 27,
+        "families": [
+          "F01",
+          "F08"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2022-p27.png",
+        "lesson": "宏观与微观分析分层排布，右端分别给关联与差异输出。"
+      },
+      {
+        "id": "C2023-p02",
+        "paper": "C2023",
+        "pdf_page": 2,
+        "families": [
+          "F06",
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2023-p02.png",
+        "lesson": "概念树先分限制和策略，再细分具体因素，同层位置形成视觉层级。"
+      },
+      {
+        "id": "C2023-p04",
+        "paper": "C2023",
+        "pdf_page": 4,
+        "families": [
+          "F03",
+          "F02"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2023-p04.png",
+        "lesson": "按品类/单品分双支，支内再分分布/关系，虚线区域界定子分析任务。"
+      },
+      {
+        "id": "C2023-p14",
+        "paper": "C2023",
+        "pdf_page": 14,
+        "families": [
+          "F07"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2023-p14.png",
+        "lesson": "中心决策模块汇集预测、回归和约束；输入来源分区，端口对应依赖。"
+      },
+      {
+        "id": "C2023-p25",
+        "paper": "C2023",
+        "pdf_page": 25,
+        "families": [
+          "F06"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2023-p25.png",
+        "lesson": "一层多指标树适合概览，指标多时通过布局与名称维持可扫读性。"
+      },
+      {
+        "id": "C2023-p30",
+        "paper": "C2023",
+        "pdf_page": 30,
+        "families": [
+          "F13"
+        ],
+        "reviewed_on": "2026-11-16",
+        "source_image": "../paper-flow/figures/C2023-p30.png",
+        "lesson": "左主题向右分三主枝，叶端解释变量，再以箭头映射到决策模型。"
+      }
+    ]
+  },
+  "user_requests": {
+    "reuse": "后续根据内容直接迁移或者微调已学结构",
+    "workflow": "流程图保留之前蓝白配色那一版的状态",
+    "drawing": "如果要绘图优先调用最先进的绘图模型"
+  },
+  "reusable_compositions": [
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06"
+  ],
+  "protected_blue_white": {
+    "status": "unchanged",
+    "sha256": {
+      "assets/paper-flow/blue-white-workflow-examples.pptx": "36ba5a20564d6a9e75fab7ab92af12f5b5af8c465faa5771d6b2ce63b82605e4",
+      "assets/paper-flow/blue-white-workflows.json": "cb3411761f035a6282d05ab02495ea6ffb70cad1fd9d718f1a52eae0486a7dba",
+      "assets/paper-flow/blue-white-workflow-previews/BW01.png": "95ea57609d903e843ed63e19ffe480c335f46fb68f265c7900b042155333de3f",
+      "assets/paper-flow/blue-white-workflow-previews/BW02.png": "4b4fd24039d23d728a02e6791eaea531219a7b2a7b90f8290ad0b490233483f0",
+      "assets/paper-flow/blue-white-workflow-previews/BW03.png": "9e568643723136a7d8db4b6535a9b44c4559080b6764b5a6420e4cd0855f92e8",
+      "references/blue-white-workflows.md": "566994c3c2b7e1ff6d2e64ad95492b3015a14c0475095e93c2cfc4f679f69475",
+      "scripts/blue_white_workflow.py": "ddc1ce0a5d3fb9b06e332dd1778d00aa9b0b897abfc2d8aff64525307ab75bb9"
+    }
+  },
+  "validation": {
+    "composition_gallery_slides": 6,
+    "visual_qa": "Original review found L01 arrow overlap and L02 ROI boundary; fixed and re-rendered.",
+    "original_sources_modified": false,
+    "independent_visual_review": "Final pass: L01 arrows separated from title markers; L02 ROI encloses full selected nodes and preserves native source detail layout.",
+    "forward_routing_check": {
+      "six_images_problem_response": "L03/add_problem_response",
+      "new_complex_illustration": "drawing-model-policy/current available advanced image tool",
+      "existing_workflow": "preserve approved blue-white resources"
+    },
+    "global_skill_direct_call": "Passed: imported installed module and generated a native comparison group."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "images": [
+    "sample-images/onsite-p04-1.png",
+    "sample-images/onsite-p04-2.jpg",
+    "sample-images/onsite-p04-3.jpg",
+    "sample-images/onsite-p04-4.png",
+    "sample-images/onsite-p04-5.png",
+    "sample-images/onsite-p04-6.png"
+  ],
+  "overview": "sample-images/onsite-p03-overview.png",
+  "details": [
+    {
+      "image": "sample-images/onsite-p03-detail-1.png",
+      "box": [
+        0.2857700975815707,
+        0.01769005725242453,
+        0.7112759935064549,
+        0.20801869680089605
+      ]
+    },
+    {
+      "image": "sample-images/onsite-p03-detail-2.png",
+      "box": [
+        -0.0029539089119744065,
+        0.2225812739154074,
+        1.0,
+        0.7951087833370171
+      ]
+    }
+  ],
+  "scope": "User-supplied source pictures retained only to demonstrate page composition. Replace with current project evidence."
+}

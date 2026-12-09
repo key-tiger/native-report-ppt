@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "default_structure_palette": "C01",
+  "palettes": [
+    {
+      "id": "C01",
+      "name": "Onsite 蓝橙结构色",
+      "kind": "structure",
+      "sources": [
+        "Onsite PPT P6/P7（原生对象及主题色）"
+      ],
+      "items": [
+        {
+          "role": "structure",
+          "label": "结构深蓝",
+          "hex": "002060",
+          "origin": "ooxml",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "secondary",
+          "label": "模块次蓝",
+          "hex": "143377",
+          "origin": "ooxml",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "focus",
+          "label": "核心橙",
+          "hex": "C55A11",
+          "origin": "theme_resolved",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "pale",
+          "label": "内容浅蓝",
+          "hex": "F5FAFE",
+          "origin": "ooxml",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "warm",
+          "label": "核心浅橙",
+          "hex": "FEF0DC",
+          "origin": "ooxml",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "emphasis",
+          "label": "文字重点红",
+          "hex": "C00000",
+          "origin": "ooxml",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "conclusion",
+          "label": "深底结论黄",
+          "hex": "FFC000",
+          "origin": "ooxml",
+          "marker": "square",
+          "line_style": "solid"
+        }
+      ],
+      "flow_roles": {
+        "input": [
+          "F5FAFE",
+          "143377",
+          "222222"
+        ],
+        "process": [
+          "FFFFFF",
+          "143377",
+          "222222"
+        ],
+        "core": [
+          "002060",
+          "002060",
+          "FFFFFF"
+        ],
+        "output": [
+          "F5FAFE",
+          "002060",
+          "002060"
+        ],
+        "decision": [
+          "FEF0DC",
+          "C55A11",
+          "222222"
+        ],
+        "accent": [
+          "FEF0DC",
+          "C55A11",
+          "222222"
+        ],
+        "validation": [
+          "002060",
+          "002060",
+          "FFFFFF"
+        ],
+        "training": [
+          "F5FAFE",
+          "143377",
+          "222222"
+        ]
+      }
+    },
+    {
+      "id": "C02",
+      "name": "交通角色图例",
+      "kind": "categorical_semantic",
+      "sources": [
+        "Onsite P10/P11/P12：原 PPT 内嵌车辆图标与场景图"
+      ],
+      "items": [
+        {
+          "role": "ego",
+          "label": "自车",
+          "hex": "1296DB",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "car",
+          "line_style": "solid"
+        },
+        {
+          "role": "attack",
+          "label": "冲突车",
+          "hex": "D81E06",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "car",
+          "line_style": "solid"
+        },
+        {
+          "role": "helper",
+          "label": "辅助车",
+          "hex": "548235",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "car",
+          "line_style": "solid"
+        },
+        {
+          "role": "background",
+          "label": "背景车",
+          "hex": "707070",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "car",
+          "line_style": "solid"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "方法对比曲线图例",
+      "kind": "categorical_methods",
+      "sources": [
+        "Onsite P16：内嵌方法对比图 Picture 3"
+      ],
+      "items": [
+        {
+          "role": "baseline_a",
+          "label": "随机搜索",
+          "hex": "9ECFE5",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "circle",
+          "line_style": "dashed"
+        },
+        {
+          "role": "baseline_b",
+          "label": "CMA-ES",
+          "hex": "4C956C",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "triangle",
+          "line_style": "solid"
+        },
+        {
+          "role": "baseline_c",
+          "label": "Repo-CEM",
+          "hex": "8E6C9E",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "diamond",
+          "line_style": "solid"
+        },
+        {
+          "role": "ours",
+          "label": "本文方法",
+          "hex": "9E1B32",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "square",
+          "line_style": "solid"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "蓝色连续量色阶",
+      "kind": "sequential",
+      "sources": [
+        "Onsite P18：内嵌热图“图片 15”"
+      ],
+      "items": [
+        {
+          "role": "low",
+          "label": "低值端",
+          "hex": "F1F7FB",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "midlow",
+          "label": "较低",
+          "hex": "B9D5E8",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "middle",
+          "label": "中间",
+          "hex": "61A7CA",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "midhigh",
+          "label": "较高",
+          "hex": "3381B9",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "high",
+          "label": "高值端",
+          "hex": "0C356F",
+          "origin": "embedded_image_exact_pixel",
+          "marker": "square",
+          "line_style": "solid"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "论文柔和分区色",
+      "kind": "categorical_stages",
+      "sources": [
+        "C2022 PDF p4/p15/p17/p24：裁图采样与归一化"
+      ],
+      "items": [
+        {
+          "role": "root",
+          "label": "主题紫灰",
+          "hex": "D8D1E8",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "input",
+          "label": "输入浅绿",
+          "hex": "CCE9C0",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "analysis",
+          "label": "分析浅黄",
+          "hex": "FFF2CD",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "method",
+          "label": "方法浅青",
+          "hex": "ADD7DF",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "adjust",
+          "label": "调整浅橙",
+          "hex": "FADAB8",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "output",
+          "label": "输出浅玫瑰",
+          "hex": "EBC7C5",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        }
+      ],
+      "flow_roles": {
+        "input": [
+          "D8D1E8",
+          "8B80A8",
+          "222222"
+        ],
+        "process": [
+          "CCE9C0",
+          "64864E",
+          "222222"
+        ],
+        "core": [
+          "FFF2CD",
+          "B08C27",
+          "222222"
+        ],
+        "output": [
+          "EBC7C5",
+          "AA7470",
+          "222222"
+        ],
+        "decision": [
+          "ADD7DF",
+          "4B7C8A",
+          "222222"
+        ],
+        "accent": [
+          "FADAB8",
+          "AA7954",
+          "222222"
+        ],
+        "validation": [
+          "143377",
+          "143377",
+          "FFFFFF"
+        ],
+        "training": [
+          "F5FAFE",
+          "143377",
+          "222222"
+        ]
+      }
+    },
+    {
+      "id": "C06",
+      "name": "蓝色层级思维导图",
+      "kind": "hierarchy",
+      "sources": [
+        "B2023 PDF p4/p9/p15/p22：蓝色层级导图"
+      ],
+      "items": [
+        {
+          "role": "root",
+          "label": "主题蓝",
+          "hex": "2F80ED",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "branch",
+          "label": "一级浅蓝",
+          "hex": "E5EBFC",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "leaf",
+          "label": "叶节点深蓝",
+          "hex": "1E439F",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "line",
+          "label": "枝线蓝",
+          "hex": "438BED",
+          "origin": "raster_sample",
+          "marker": "square",
+          "line_style": "solid"
+        }
+      ],
+      "flow_roles": {
+        "input": [
+          "F5FAFE",
+          "438BED",
+          "222222"
+        ],
+        "process": [
+          "E5EBFC",
+          "438BED",
+          "1E439F"
+        ],
+        "core": [
+          "2F80ED",
+          "2F80ED",
+          "FFFFFF"
+        ],
+        "output": [
+          "FFFFFF",
+          "438BED",
+          "1E439F"
+        ],
+        "decision": [
+          "FEF0DC",
+          "C55A11",
+          "222222"
+        ],
+        "accent": [
+          "FFFFFF",
+          "C55A11",
+          "222222"
+        ],
+        "validation": [
+          "143377",
+          "143377",
+          "FFFFFF"
+        ],
+        "training": [
+          "F5FAFE",
+          "143377",
+          "222222"
+        ]
+      }
+    },
+    {
+      "id": "C07",
+      "name": "蓝绿主枝与分组",
+      "kind": "hierarchy",
+      "sources": [
+        "A2023 PDF p4/p14/p20：蓝绿导图的归一化方案"
+      ],
+      "items": [
+        {
+          "role": "root",
+          "label": "主题绿",
+          "hex": "45B889",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "branch",
+          "label": "主枝蓝绿",
+          "hex": "16798F",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "region",
+          "label": "分区浅青",
+          "hex": "EEF8F7",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "number",
+          "label": "编号橙",
+          "hex": "F39C35",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        },
+        {
+          "role": "ink",
+          "label": "深色标签",
+          "hex": "1D5262",
+          "origin": "normalized",
+          "marker": "square",
+          "line_style": "solid"
+        }
+      ],
+      "flow_roles": {
+        "input": [
+          "EEF8F7",
+          "16798F",
+          "222222"
+        ],
+        "process": [
+          "FFFFFF",
+          "16798F",
+          "1D5262"
+        ],
+        "core": [
+          "45B889",
+          "16798F",
+          "173A32"
+        ],
+        "output": [
+          "EEF8F7",
+          "16798F",
+          "1D5262"
+        ],
+        "decision": [
+          "FEF0DC",
+          "C55A11",
+          "222222"
+        ],
+        "accent": [
+          "FEF0DC",
+          "F39C35",
+          "222222"
+        ],
+        "validation": [
+          "16798F",
+          "16798F",
+          "FFFFFF"
+        ],
+        "training": [
+          "EEF8F7",
+          "16798F",
+          "222222"
+        ]
+      }
+    }
+  ],
+  "origin_definitions": {
+    "ooxml": "原生对象明确的sRGB值",
+    "theme_resolved": "主题accent2=ED7D31，HSL明度lumMod=75000，解析为C55A11",
+    "embedded_image_exact_pixel": "PPT内嵌原图中占比显著的实际像素值；不是原生图表色属性",
+    "raster_sample": "PDF裁图量化采样，可能受抗锯齿和压缩影响",
+    "normalized": "在观察基础上为新作归一化的值，不宣称原稿精确色值"
+  },
+  "table_style": {
+    "source": "Onsite P16",
+    "summary_row": {
+      "hex": "E2F0D9",
+      "origin": "theme_resolved",
+      "raw": "accent6=70AD47; lumMod=20000; lumOff=80000"
+    },
+    "method_emphasis": {
+      "hex": "C00000",
+      "origin": "ooxml"
+    },
+    "new_header": {
+      "hex": "4472C4",
+      "origin": "normalized",
+      "note": "按原稿蓝表头视觉和Office accent1设置的新作建议"
+    }
+  }
+}

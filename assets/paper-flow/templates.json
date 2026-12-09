@@ -1,0 +1,2948 @@
+{
+  "schema_version": 1,
+  "canvas": [
+    1200,
+    500
+  ],
+  "note": "结构归纳模板；短标签为可替换示例，机制和数据以当前任务为准。",
+  "templates": [
+    {
+      "id": "F01",
+      "name": "分区式三阶段流程",
+      "use": "解释输入、处理与输出的依赖顺序。",
+      "message": "每个阶段写清输入、操作和输出对象。",
+      "sources": [
+        "B2024 PDF p9 图5",
+        "B2024 PDF p18 图8"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "输入材料",
+          "box": [
+            70,
+            190,
+            200,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "条件与变量",
+          "box": [
+            70,
+            300,
+            200,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "核心处理",
+          "box": [
+            500,
+            190,
+            200,
+            66
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "中间表示",
+          "box": [
+            500,
+            300,
+            200,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "e",
+          "text": "输出方案",
+          "box": [
+            930,
+            190,
+            200,
+            66
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "f",
+          "text": "结果检查",
+          "box": [
+            930,
+            300,
+            200,
+            66
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "b",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "d",
+          "to": "f",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        }
+      ],
+      "groups": [
+        {
+          "id": "in",
+          "title": "01 输入",
+          "box": [
+            30,
+            105,
+            280,
+            310
+          ],
+          "dashed": true,
+          "accent": false
+        },
+        {
+          "id": "method",
+          "title": "02 处理",
+          "box": [
+            460,
+            105,
+            280,
+            310
+          ],
+          "dashed": true,
+          "accent": true
+        },
+        {
+          "id": "out",
+          "title": "03 输出",
+          "box": [
+            890,
+            105,
+            280,
+            310
+          ],
+          "dashed": true,
+          "accent": false
+        }
+      ],
+      "labels": []
+    },
+    {
+      "id": "F02",
+      "name": "右展式三层思维导图",
+      "use": "主题在左；一级分支按任务分解，叶节点给方法、对象或解释。",
+      "message": "一级分支同粒度，叶节点用短语表达。",
+      "sources": [
+        "B2023 PDF p4 图2",
+        "B2023 PDF p22 图17"
+      ],
+      "nodes": [
+        {
+          "id": "root",
+          "text": "研究主题",
+          "box": [
+            25,
+            215,
+            240,
+            80
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a",
+          "text": "任务分解",
+          "box": [
+            470,
+            65,
+            210,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "方法设计",
+          "box": [
+            470,
+            215,
+            210,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "结果分析",
+          "box": [
+            470,
+            365,
+            210,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a1",
+          "text": "对象与范围",
+          "box": [
+            920,
+            40,
+            220,
+            52
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a2",
+          "text": "输入与约束",
+          "box": [
+            920,
+            105,
+            220,
+            52
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b1",
+          "text": "核心机制",
+          "box": [
+            920,
+            195,
+            220,
+            52
+          ],
+          "role": "accent",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b2",
+          "text": "求解方式",
+          "box": [
+            920,
+            260,
+            220,
+            52
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c1",
+          "text": "评价维度",
+          "box": [
+            920,
+            350,
+            220,
+            52
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c2",
+          "text": "输出含义",
+          "box": [
+            920,
+            415,
+            220,
+            52
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "root",
+          "to": "a",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "root",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "root",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "a",
+          "to": "a1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "a",
+          "to": "a2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "b",
+          "to": "b1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "b",
+          "to": "b2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "c",
+          "to": "c1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "c",
+          "to": "c2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    },
+    {
+      "id": "F03",
+      "name": "并行分支与汇合流程",
+      "use": "多个支路独立处理，共同构成下游分析输入。",
+      "message": "并行关系由分叉与汇合表达，支路等高。",
+      "sources": [
+        "C2021 PDF p12 图16",
+        "C2022 PDF p4 图2"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "共同输入",
+          "box": [
+            30,
+            215,
+            180,
+            70
+          ],
+          "role": "input",
+          "shape": "input",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "支路 A\n特征处理",
+          "box": [
+            360,
+            55,
+            220,
+            80
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "支路 B\n模型分析",
+          "box": [
+            360,
+            210,
+            220,
+            80
+          ],
+          "role": "accent",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "支路 C\n条件检查",
+          "box": [
+            360,
+            365,
+            220,
+            80
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "e",
+          "text": "信息汇合",
+          "box": [
+            760,
+            215,
+            180,
+            70
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "f",
+          "text": "统一输出",
+          "box": [
+            1010,
+            215,
+            170,
+            70
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              285,
+              250
+            ],
+            [
+              285,
+              95
+            ]
+          ]
+        },
+        {
+          "from": "a",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "a",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              285,
+              250
+            ],
+            [
+              285,
+              405
+            ]
+          ]
+        },
+        {
+          "from": "b",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              665,
+              95
+            ],
+            [
+              665,
+              250
+            ]
+          ]
+        },
+        {
+          "from": "c",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "d",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              665,
+              405
+            ],
+            [
+              665,
+              250
+            ]
+          ]
+        },
+        {
+          "from": "e",
+          "to": "f",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    },
+    {
+      "id": "F04",
+      "name": "判断与迭代回路流程",
+      "use": "算法或重复操作存在清晰的继续、停止条件。",
+      "message": "判断写条件，出口写“是/否”，回路回到更新点。",
+      "sources": [
+        "A2021 PDF p8 图5",
+        "B2024 PDF p4 图2"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "开始",
+          "box": [
+            25,
+            210,
+            130,
+            70
+          ],
+          "role": "input",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "初始化",
+          "box": [
+            220,
+            210,
+            170,
+            70
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "执行与更新",
+          "box": [
+            455,
+            210,
+            200,
+            70
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "满足\n停止条件？",
+          "box": [
+            740,
+            180,
+            210,
+            130
+          ],
+          "role": "decision",
+          "shape": "decision",
+          "font_pt": 16
+        },
+        {
+          "id": "e",
+          "text": "输出结果",
+          "box": [
+            1025,
+            210,
+            160,
+            70
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "d",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "d",
+          "to": "c",
+          "from_port": "bottom",
+          "to_port": "bottom",
+          "directed": true,
+          "via": [
+            [
+              845,
+              410
+            ],
+            [
+              555,
+              410
+            ]
+          ]
+        }
+      ],
+      "groups": [],
+      "labels": [
+        {
+          "text": "是",
+          "box": [
+            950,
+            205,
+            75,
+            35
+          ]
+        },
+        {
+          "text": "否：继续更新",
+          "box": [
+            620,
+            415,
+            220,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "目标—变量—约束建模图",
+      "use": "用明确的优化问题要素解释求解任务。",
+      "message": "目标、变量和约束汇入同一个求解模块。",
+      "sources": [
+        "B2020 PDF p3 图1",
+        "B2023 PDF p15 图11"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "目标函数",
+          "box": [
+            60,
+            55,
+            225,
+            70
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "决策变量",
+          "box": [
+            60,
+            215,
+            225,
+            70
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "约束条件",
+          "box": [
+            60,
+            375,
+            225,
+            70
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "问题形式化",
+          "box": [
+            490,
+            215,
+            220,
+            70
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "e",
+          "text": "求解器",
+          "box": [
+            855,
+            130,
+            230,
+            70
+          ],
+          "role": "accent",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "f",
+          "text": "方案与验证",
+          "box": [
+            855,
+            300,
+            230,
+            70
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              385,
+              90
+            ],
+            [
+              385,
+              250
+            ]
+          ]
+        },
+        {
+          "from": "b",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              385,
+              410
+            ],
+            [
+              385,
+              250
+            ]
+          ]
+        },
+        {
+          "from": "d",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              780,
+              250
+            ],
+            [
+              780,
+              165
+            ]
+          ]
+        },
+        {
+          "from": "e",
+          "to": "f",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    },
+    {
+      "id": "F06",
+      "name": "自上而下分层指标树",
+      "use": "展示整体、维度、细分指标之间的包含关系。",
+      "message": "同一层级保持同一抽象尺度与视觉重量。",
+      "sources": [
+        "C2020 PDF p7 图4-3",
+        "C2021 PDF p9 图11",
+        "C2022 PDF p21 图16"
+      ],
+      "nodes": [
+        {
+          "id": "r",
+          "text": "评价目标",
+          "box": [
+            460,
+            25,
+            280,
+            65
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a",
+          "text": "维度 A",
+          "box": [
+            100,
+            190,
+            220,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "维度 B",
+          "box": [
+            490,
+            190,
+            220,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "维度 C",
+          "box": [
+            880,
+            190,
+            220,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a1",
+          "text": "指标 A1",
+          "box": [
+            40,
+            385,
+            150,
+            58
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a2",
+          "text": "指标 A2",
+          "box": [
+            230,
+            385,
+            150,
+            58
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b1",
+          "text": "指标 B1",
+          "box": [
+            430,
+            385,
+            150,
+            58
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b2",
+          "text": "指标 B2",
+          "box": [
+            620,
+            385,
+            150,
+            58
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c1",
+          "text": "指标 C1",
+          "box": [
+            820,
+            385,
+            150,
+            58
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c2",
+          "text": "指标 C2",
+          "box": [
+            1010,
+            385,
+            150,
+            58
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "a",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "b",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "c",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "a",
+          "to": "a1",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "a",
+          "to": "a2",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "b",
+          "to": "b1",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "b",
+          "to": "b2",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "c",
+          "to": "c1",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "c",
+          "to": "c2",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": false,
+          "curve": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    },
+    {
+      "id": "F07",
+      "name": "预测与约束汇入决策",
+      "use": "说明历史数据、预测量和约束如何共同支撑决策。",
+      "message": "输入汇入核心决策，数据依赖靠箭头标签解释。",
+      "sources": [
+        "C2023 PDF p14 图11",
+        "B2020 PDF p9 图5"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "历史数据",
+          "box": [
+            30,
+            115,
+            190,
+            75
+          ],
+          "role": "input",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "关系建模",
+          "box": [
+            330,
+            115,
+            210,
+            75
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "未来量预测",
+          "box": [
+            330,
+            315,
+            210,
+            75
+          ],
+          "role": "accent",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "已知约束",
+          "box": [
+            700,
+            35,
+            220,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "e",
+          "text": "联合决策",
+          "box": [
+            700,
+            215,
+            220,
+            90
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "f",
+          "text": "方案输出",
+          "box": [
+            1010,
+            225,
+            170,
+            70
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "a",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              275,
+              152.5
+            ],
+            [
+              275,
+              352.5
+            ]
+          ]
+        },
+        {
+          "from": "b",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              620,
+              152.5
+            ],
+            [
+              620,
+              260
+            ]
+          ]
+        },
+        {
+          "from": "c",
+          "to": "e",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              620,
+              352.5
+            ],
+            [
+              620,
+              260
+            ]
+          ]
+        },
+        {
+          "from": "d",
+          "to": "e",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": true
+        },
+        {
+          "from": "e",
+          "to": "f",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    },
+    {
+      "id": "F08",
+      "name": "双侧展开式思维导图",
+      "use": "中心主题两侧分别呈现证据来源与分析任务。",
+      "message": "先固定左右语义，再展开次级说明。",
+      "sources": [
+        "B2021 PDF p3 图2",
+        "B2021 PDF p9 图10",
+        "A2023 PDF p4 图1"
+      ],
+      "nodes": [
+        {
+          "id": "r",
+          "text": "中心主题",
+          "box": [
+            475,
+            215,
+            250,
+            75
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a",
+          "text": "数据来源",
+          "box": [
+            150,
+            90,
+            210,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "理论依据",
+          "box": [
+            150,
+            350,
+            210,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "机制分析",
+          "box": [
+            840,
+            90,
+            210,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "模型检验",
+          "box": [
+            840,
+            350,
+            210,
+            65
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a1",
+          "text": "数据与变量",
+          "box": [
+            10,
+            20,
+            190,
+            50
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b1",
+          "text": "已知规律",
+          "box": [
+            10,
+            430,
+            190,
+            50
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c1",
+          "text": "作用与关系",
+          "box": [
+            995,
+            20,
+            190,
+            50
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d1",
+          "text": "条件与证据",
+          "box": [
+            995,
+            430,
+            190,
+            50
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "a",
+          "from_port": "left",
+          "to_port": "right",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "b",
+          "from_port": "left",
+          "to_port": "right",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "a",
+          "to": "a1",
+          "from_port": "top",
+          "to_port": "right",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "b",
+          "to": "b1",
+          "from_port": "bottom",
+          "to_port": "right",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "c",
+          "to": "c1",
+          "from_port": "top",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "d",
+          "to": "d1",
+          "from_port": "bottom",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    },
+    {
+      "id": "F09",
+      "name": "算法主干与局部改进",
+      "use": "保留基础算法主干，单独圈出实际改动步骤。",
+      "message": "改进框落在具体步骤，解释输入与输出的变化。",
+      "sources": [
+        "C2021 PDF p13 图17",
+        "C2022 PDF p17 图9"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "输入与参数",
+          "box": [
+            30,
+            220,
+            175,
+            70
+          ],
+          "role": "input",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "初始化中心",
+          "box": [
+            300,
+            220,
+            190,
+            70
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "改进处理",
+          "box": [
+            605,
+            220,
+            190,
+            70
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "后续迭代",
+          "box": [
+            900,
+            220,
+            190,
+            70
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        }
+      ],
+      "groups": [
+        {
+          "id": "delta",
+          "title": "改进范围",
+          "box": [
+            560,
+            130,
+            280,
+            240
+          ],
+          "dashed": true,
+          "accent": true
+        }
+      ],
+      "labels": [
+        {
+          "text": "基础主干",
+          "box": [
+            280,
+            85,
+            220,
+            35
+          ]
+        },
+        {
+          "text": "机制与作用",
+          "box": [
+            570,
+            385,
+            260,
+            35
+          ]
+        },
+        {
+          "text": "后续流程保持对应",
+          "box": [
+            875,
+            85,
+            280,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "name": "交叉验证矩阵示意",
+      "use": "展示训练/验证分工、逐轮轮换与误差汇总。",
+      "message": "颜色与文字共同区分训练和验证。",
+      "sources": [
+        "C2022 PDF p25 图21"
+      ],
+      "nodes": [
+        {
+          "id": "row0",
+          "text": "",
+          "box": [
+            140,
+            125,
+            650,
+            58
+          ],
+          "role": "process",
+          "shape": "rect",
+          "font_pt": 14
+        },
+        {
+          "id": "row1",
+          "text": "",
+          "box": [
+            140,
+            193,
+            650,
+            58
+          ],
+          "role": "process",
+          "shape": "rect",
+          "font_pt": 14
+        },
+        {
+          "id": "row2",
+          "text": "",
+          "box": [
+            140,
+            261,
+            650,
+            58
+          ],
+          "role": "process",
+          "shape": "rect",
+          "font_pt": 14
+        },
+        {
+          "id": "row3",
+          "text": "",
+          "box": [
+            140,
+            329,
+            650,
+            58
+          ],
+          "role": "process",
+          "shape": "rect",
+          "font_pt": 14
+        },
+        {
+          "id": "row4",
+          "text": "",
+          "box": [
+            140,
+            397,
+            650,
+            58
+          ],
+          "role": "process",
+          "shape": "rect",
+          "font_pt": 14
+        },
+        {
+          "id": "d00",
+          "text": "验证",
+          "box": [
+            150,
+            130,
+            110,
+            48
+          ],
+          "role": "validation",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d01",
+          "text": "训练",
+          "box": [
+            280,
+            130,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d02",
+          "text": "训练",
+          "box": [
+            410,
+            130,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d03",
+          "text": "训练",
+          "box": [
+            540,
+            130,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d04",
+          "text": "训练",
+          "box": [
+            670,
+            130,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "e0",
+          "text": "E1",
+          "box": [
+            860,
+            130,
+            110,
+            48
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d10",
+          "text": "训练",
+          "box": [
+            150,
+            198,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d11",
+          "text": "验证",
+          "box": [
+            280,
+            198,
+            110,
+            48
+          ],
+          "role": "validation",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d12",
+          "text": "训练",
+          "box": [
+            410,
+            198,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d13",
+          "text": "训练",
+          "box": [
+            540,
+            198,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d14",
+          "text": "训练",
+          "box": [
+            670,
+            198,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "e1",
+          "text": "E2",
+          "box": [
+            860,
+            198,
+            110,
+            48
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d20",
+          "text": "训练",
+          "box": [
+            150,
+            266,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d21",
+          "text": "训练",
+          "box": [
+            280,
+            266,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d22",
+          "text": "验证",
+          "box": [
+            410,
+            266,
+            110,
+            48
+          ],
+          "role": "validation",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d23",
+          "text": "训练",
+          "box": [
+            540,
+            266,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d24",
+          "text": "训练",
+          "box": [
+            670,
+            266,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "e2",
+          "text": "E3",
+          "box": [
+            860,
+            266,
+            110,
+            48
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d30",
+          "text": "训练",
+          "box": [
+            150,
+            334,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d31",
+          "text": "训练",
+          "box": [
+            280,
+            334,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d32",
+          "text": "训练",
+          "box": [
+            410,
+            334,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d33",
+          "text": "验证",
+          "box": [
+            540,
+            334,
+            110,
+            48
+          ],
+          "role": "validation",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d34",
+          "text": "训练",
+          "box": [
+            670,
+            334,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "e3",
+          "text": "E4",
+          "box": [
+            860,
+            334,
+            110,
+            48
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d40",
+          "text": "训练",
+          "box": [
+            150,
+            402,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d41",
+          "text": "训练",
+          "box": [
+            280,
+            402,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d42",
+          "text": "训练",
+          "box": [
+            410,
+            402,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d43",
+          "text": "训练",
+          "box": [
+            540,
+            402,
+            110,
+            48
+          ],
+          "role": "training",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "d44",
+          "text": "验证",
+          "box": [
+            670,
+            402,
+            110,
+            48
+          ],
+          "role": "validation",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "e4",
+          "text": "E5",
+          "box": [
+            860,
+            402,
+            110,
+            48
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 14
+        },
+        {
+          "id": "avg",
+          "text": "均值\n与波动",
+          "box": [
+            1040,
+            240,
+            140,
+            80
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "row0",
+          "to": "e0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "row1",
+          "to": "e1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "row2",
+          "to": "e2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "row3",
+          "to": "e3",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "row4",
+          "to": "e4",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "e0",
+          "to": "avg",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              1005,
+              154
+            ],
+            [
+              1005,
+              280
+            ]
+          ]
+        },
+        {
+          "from": "e1",
+          "to": "avg",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              1005,
+              222
+            ],
+            [
+              1005,
+              280
+            ]
+          ]
+        },
+        {
+          "from": "e2",
+          "to": "avg",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              1005,
+              290
+            ],
+            [
+              1005,
+              280
+            ]
+          ]
+        },
+        {
+          "from": "e3",
+          "to": "avg",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              1005,
+              358
+            ],
+            [
+              1005,
+              280
+            ]
+          ]
+        },
+        {
+          "from": "e4",
+          "to": "avg",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true,
+          "via": [
+            [
+              1005,
+              426
+            ],
+            [
+              1005,
+              280
+            ]
+          ]
+        }
+      ],
+      "groups": [],
+      "labels": [
+        {
+          "text": "分组示例：5 折；每轮一个验证子集",
+          "box": [
+            80,
+            10,
+            760,
+            40
+          ]
+        },
+        {
+          "text": "汇总",
+          "box": [
+            1020,
+            65,
+            150,
+            35
+          ]
+        },
+        {
+          "text": "D1",
+          "box": [
+            150,
+            70,
+            110,
+            35
+          ]
+        },
+        {
+          "text": "D2",
+          "box": [
+            280,
+            70,
+            110,
+            35
+          ]
+        },
+        {
+          "text": "D3",
+          "box": [
+            410,
+            70,
+            110,
+            35
+          ]
+        },
+        {
+          "text": "D4",
+          "box": [
+            540,
+            70,
+            110,
+            35
+          ]
+        },
+        {
+          "text": "D5",
+          "box": [
+            670,
+            70,
+            110,
+            35
+          ]
+        },
+        {
+          "text": "第 1 轮",
+          "box": [
+            5,
+            130,
+            125,
+            48
+          ]
+        },
+        {
+          "text": "第 2 轮",
+          "box": [
+            5,
+            198,
+            125,
+            48
+          ]
+        },
+        {
+          "text": "第 3 轮",
+          "box": [
+            5,
+            266,
+            125,
+            48
+          ]
+        },
+        {
+          "text": "第 4 轮",
+          "box": [
+            5,
+            334,
+            125,
+            48
+          ]
+        },
+        {
+          "text": "第 5 轮",
+          "box": [
+            5,
+            402,
+            125,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "name": "实体流程与外部反馈",
+      "use": "区分正向生产/业务流和返工、回收、反馈路径。",
+      "message": "主流程横向，回收与反馈从图外侧返回。",
+      "sources": [
+        "B2024 PDF p10 图6"
+      ],
+      "nodes": [
+        {
+          "id": "a",
+          "text": "零件输入",
+          "box": [
+            30,
+            210,
+            185,
+            75
+          ],
+          "role": "input",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "加工与装配",
+          "box": [
+            320,
+            210,
+            220,
+            75
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "是否合格？",
+          "box": [
+            650,
+            180,
+            210,
+            135
+          ],
+          "role": "decision",
+          "shape": "decision",
+          "font_pt": 16
+        },
+        {
+          "id": "d",
+          "text": "交付使用",
+          "box": [
+            970,
+            210,
+            200,
+            75
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "e",
+          "text": "返工与回收",
+          "box": [
+            650,
+            385,
+            210,
+            70
+          ],
+          "role": "accent",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "a",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "e",
+          "from_port": "bottom",
+          "to_port": "top",
+          "directed": true
+        },
+        {
+          "from": "e",
+          "to": "a",
+          "from_port": "left",
+          "to_port": "bottom",
+          "directed": true,
+          "via": [
+            [
+              122.5,
+              420
+            ]
+          ]
+        },
+        {
+          "from": "d",
+          "to": "c",
+          "from_port": "top",
+          "to_port": "top",
+          "directed": true,
+          "via": [
+            [
+              1070,
+              70
+            ],
+            [
+              755,
+              70
+            ]
+          ],
+          "dashed": true
+        }
+      ],
+      "groups": [],
+      "labels": [
+        {
+          "text": "合格",
+          "box": [
+            865,
+            205,
+            100,
+            35
+          ]
+        },
+        {
+          "text": "不合格",
+          "box": [
+            770,
+            335,
+            150,
+            35
+          ]
+        },
+        {
+          "text": "使用反馈",
+          "box": [
+            825,
+            25,
+            230,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "name": "分层网络结构示意",
+      "use": "用列表示网络层，用节点和连接表达层间关系。",
+      "message": "实际层数、节点数和连接按当前模型确定。",
+      "sources": [
+        "B2021 PDF p13 图15"
+      ],
+      "nodes": [
+        {
+          "id": "l0n0",
+          "text": "1",
+          "box": [
+            70,
+            135,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l0n1",
+          "text": "2",
+          "box": [
+            70,
+            375,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l1n0",
+          "text": "1",
+          "box": [
+            370,
+            135,
+            90,
+            70
+          ],
+          "role": "core",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l1n1",
+          "text": "2",
+          "box": [
+            370,
+            255,
+            90,
+            70
+          ],
+          "role": "core",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l1n2",
+          "text": "3",
+          "box": [
+            370,
+            375,
+            90,
+            70
+          ],
+          "role": "core",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l2n0",
+          "text": "1",
+          "box": [
+            670,
+            135,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l2n1",
+          "text": "2",
+          "box": [
+            670,
+            255,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l2n2",
+          "text": "3",
+          "box": [
+            670,
+            375,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l3n0",
+          "text": "1",
+          "box": [
+            1000,
+            135,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        },
+        {
+          "id": "l3n1",
+          "text": "2",
+          "box": [
+            1000,
+            375,
+            90,
+            70
+          ],
+          "role": "process",
+          "shape": "ellipse",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "l0n0",
+          "to": "l1n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l0n0",
+          "to": "l1n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l0n0",
+          "to": "l1n2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l0n1",
+          "to": "l1n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l0n1",
+          "to": "l1n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l0n1",
+          "to": "l1n2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n0",
+          "to": "l2n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n0",
+          "to": "l2n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n0",
+          "to": "l2n2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n1",
+          "to": "l2n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n1",
+          "to": "l2n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n1",
+          "to": "l2n2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n2",
+          "to": "l2n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n2",
+          "to": "l2n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l1n2",
+          "to": "l2n2",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l2n0",
+          "to": "l3n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l2n0",
+          "to": "l3n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l2n1",
+          "to": "l3n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l2n1",
+          "to": "l3n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l2n2",
+          "to": "l3n0",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "l2n2",
+          "to": "l3n1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        }
+      ],
+      "groups": [],
+      "labels": [
+        {
+          "text": "输入层",
+          "box": [
+            40,
+            25,
+            200,
+            35
+          ]
+        },
+        {
+          "text": "表示层",
+          "box": [
+            340,
+            25,
+            200,
+            35
+          ]
+        },
+        {
+          "text": "聚合层",
+          "box": [
+            640,
+            25,
+            200,
+            35
+          ]
+        },
+        {
+          "text": "输出层",
+          "box": [
+            970,
+            25,
+            200,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "name": "分支展开与落点映射",
+      "use": "主题拆为三条语义平行的分支，并映射到具体输出。",
+      "message": "分支说明“由什么构成”，箭头说明“作用于哪里”。",
+      "sources": [
+        "B2022 PDF p10 图7",
+        "B2022 PDF p13 图11",
+        "C2023 PDF p30 图21"
+      ],
+      "nodes": [
+        {
+          "id": "r",
+          "text": "主题 / 任务",
+          "box": [
+            20,
+            215,
+            225,
+            75
+          ],
+          "role": "core",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a",
+          "text": "因素 A",
+          "box": [
+            460,
+            55,
+            200,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b",
+          "text": "因素 B",
+          "box": [
+            460,
+            215,
+            200,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c",
+          "text": "因素 C",
+          "box": [
+            460,
+            375,
+            200,
+            66
+          ],
+          "role": "process",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "a1",
+          "text": "具体对象 A",
+          "box": [
+            925,
+            55,
+            235,
+            66
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "b1",
+          "text": "具体对象 B",
+          "box": [
+            925,
+            215,
+            235,
+            66
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        },
+        {
+          "id": "c1",
+          "text": "具体对象 C",
+          "box": [
+            925,
+            375,
+            235,
+            66
+          ],
+          "role": "output",
+          "shape": "round",
+          "font_pt": 16
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "a",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "b",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "r",
+          "to": "c",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": false,
+          "curve": true
+        },
+        {
+          "from": "a",
+          "to": "a1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "b",
+          "to": "b1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        },
+        {
+          "from": "c",
+          "to": "c1",
+          "from_port": "right",
+          "to_port": "left",
+          "directed": true
+        }
+      ],
+      "groups": [],
+      "labels": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "native-report-ppt"
+  short_description: "直接迁移原稿排版并按内容微调，制作原生可编辑中文答辩PPT"
+  default_prompt: "使用 $native-report-ppt，优先复制匹配的原稿页或原生分组，替换当前内容并做必要微调，保留原来的图文位置、文字层级和方框箭头；需要新绘图时优先当前可用先进绘图模型，交付原生可编辑PPT。"

@@ -1,0 +1,502 @@
+{
+  "primary_deck": 1,
+  "slide_count_total": 46,
+  "reference_use": "Visual study only. Do not copy identities, logos, claims, or data into unrelated presentations.",
+  "decks": [
+    {
+      "id": 1,
+      "filename": "Onsite第五赛道答辩v2-熊宸.pptx",
+      "sha256": "bb39ba82fe09cc138414fd12f148187ed550a5f718249f1511a686e0fafb09e7",
+      "slide_count": 22,
+      "size_bytes": 16699949,
+      "slide_size_in": [
+        13.333,
+        7.5
+      ],
+      "explicit_latin_fonts_by_char": [
+        [
+          "Times New Roman",
+          1134
+        ],
+        [
+          "微软雅黑",
+          875
+        ],
+        [
+          "Arial",
+          686
+        ],
+        [
+          "+mn-ea",
+          270
+        ],
+        [
+          "Microsoft YaHei",
+          22
+        ]
+      ],
+      "explicit_sizes_by_char": [
+        [
+          "16.0",
+          808
+        ],
+        [
+          "14.0",
+          762
+        ],
+        [
+          "28.0",
+          714
+        ],
+        [
+          "20.0",
+          517
+        ],
+        [
+          "24.0",
+          244
+        ],
+        [
+          "15.0",
+          109
+        ],
+        [
+          "12.0",
+          84
+        ],
+        [
+          "18.0",
+          76
+        ],
+        [
+          "17.0",
+          66
+        ],
+        [
+          "10.0",
+          64
+        ],
+        [
+          "27.0",
+          42
+        ],
+        [
+          "22.0",
+          25
+        ],
+        [
+          "40.0",
+          15
+        ],
+        [
+          "9.0",
+          14
+        ],
+        [
+          "19.0",
+          12
+        ],
+        [
+          "10.5",
+          9
+        ],
+        [
+          "48.0",
+          7
+        ]
+      ],
+      "counts_including_group_children": {
+        "AUTO_SHAPE (1)": 320,
+        "TEXT_BOX (17)": 192,
+        "PICTURE (13)": 127,
+        "TABLE (19)": 4,
+        "PLACEHOLDER (14)": 14,
+        "GROUP (6)": 69,
+        "LINE (9)": 89,
+        "FREEFORM (5)": 11,
+        "MEDIA (16)": 4
+      }
+    },
+    {
+      "id": 2,
+      "filename": "保研面试.pptx",
+      "sha256": "31ee66755e0fbe4da9eb1058fbcbc514e3d390d92dc9c2364acddc8bdb8d6cda",
+      "slide_count": 13,
+      "size_bytes": 2668649,
+      "slide_size_in": [
+        13.333,
+        7.5
+      ],
+      "explicit_latin_fonts_by_char": [
+        [
+          "微软雅黑",
+          661
+        ],
+        [
+          "+mj-ea",
+          232
+        ],
+        [
+          "Times New Roman",
+          217
+        ],
+        [
+          "Arial",
+          167
+        ],
+        [
+          "+mn-ea",
+          115
+        ],
+        [
+          "微软雅黑 Light",
+          53
+        ],
+        [
+          "Arial Bold",
+          2
+        ]
+      ],
+      "explicit_sizes_by_char": [
+        [
+          "16.0",
+          480
+        ],
+        [
+          "20.0",
+          423
+        ],
+        [
+          "12.0",
+          189
+        ],
+        [
+          "28.0",
+          99
+        ],
+        [
+          "24.0",
+          50
+        ],
+        [
+          "18.0",
+          35
+        ],
+        [
+          "26.0",
+          23
+        ],
+        [
+          "48.0",
+          20
+        ],
+        [
+          "44.0",
+          13
+        ],
+        [
+          "22.0",
+          8
+        ],
+        [
+          "40.0",
+          6
+        ],
+        [
+          "96.0",
+          6
+        ],
+        [
+          "60.0",
+          2
+        ],
+        [
+          "36.0",
+          2
+        ]
+      ],
+      "counts_including_group_children": {
+        "GROUP (6)": 50,
+        "FREEFORM (5)": 374,
+        "TEXT_BOX (17)": 89,
+        "AUTO_SHAPE (1)": 83,
+        "LINE (9)": 3,
+        "PLACEHOLDER (14)": 7,
+        "PICTURE (13)": 16,
+        "TABLE (19)": 1
+      }
+    },
+    {
+      "id": 3,
+      "filename": "总结.pptx",
+      "sha256": "90e5d3c51b05ad89d42bda5d9399f39969d0b31361d7007553389ee2d8071db0",
+      "slide_count": 5,
+      "size_bytes": 736668,
+      "slide_size_in": [
+        13.333,
+        7.5
+      ],
+      "explicit_latin_fonts_by_char": [
+        [
+          "Arial",
+          679
+        ],
+        [
+          "微软雅黑",
+          307
+        ],
+        [
+          "Times New Roman",
+          56
+        ],
+        [
+          "思源宋体 CN Heavy",
+          23
+        ]
+      ],
+      "explicit_sizes_by_char": [
+        [
+          "16.0",
+          513
+        ],
+        [
+          "24.0",
+          189
+        ],
+        [
+          "32.0",
+          60
+        ],
+        [
+          "20.0",
+          57
+        ],
+        [
+          "28.0",
+          33
+        ],
+        [
+          "22.0",
+          26
+        ],
+        [
+          "54.0",
+          23
+        ],
+        [
+          "26.0",
+          23
+        ]
+      ],
+      "counts_including_group_children": {
+        "FREEFORM (5)": 29,
+        "GROUP (6)": 40,
+        "TEXT_BOX (17)": 55,
+        "AUTO_SHAPE (1)": 62,
+        "PICTURE (13)": 6,
+        "LINE (9)": 1
+      }
+    },
+    {
+      "id": 4,
+      "filename": "智能无透镜光纤显微成像.pptx",
+      "sha256": "8a34951afe2fd018678ad6762c2119619b412f95d953cf02b0cbeba2ebc23ef7",
+      "slide_count": 5,
+      "size_bytes": 13512870,
+      "slide_size_in": [
+        13.333,
+        7.5
+      ],
+      "explicit_latin_fonts_by_char": [
+        [
+          "微软雅黑",
+          442
+        ],
+        [
+          "Arial",
+          216
+        ],
+        [
+          "Times New Roman",
+          75
+        ],
+        [
+          "Microsoft YaHei",
+          41
+        ]
+      ],
+      "explicit_sizes_by_char": [
+        [
+          "14.0",
+          220
+        ],
+        [
+          "20.0",
+          165
+        ],
+        [
+          "28.0",
+          101
+        ],
+        [
+          "16.0",
+          81
+        ],
+        [
+          "18.0",
+          67
+        ],
+        [
+          "12.0",
+          42
+        ],
+        [
+          "32.0",
+          19
+        ],
+        [
+          "24.0",
+          19
+        ],
+        [
+          "22.0",
+          13
+        ]
+      ],
+      "counts_including_group_children": {
+        "TEXT_BOX (17)": 34,
+        "GROUP (6)": 23,
+        "AUTO_SHAPE (1)": 61,
+        "FREEFORM (5)": 6,
+        "PICTURE (13)": 19
+      }
+    },
+    {
+      "id": 5,
+      "filename": "研究基础与研究计划模板.pptx",
+      "sha256": "f04682e6f5d26179b383362a5bbb609a4440e24a41ff3949f3ca6029e92dc1c8",
+      "slide_count": 1,
+      "size_bytes": 59435,
+      "slide_size_in": [
+        13.333,
+        7.5
+      ],
+      "explicit_latin_fonts_by_char": [
+        [
+          "微软雅黑",
+          264
+        ],
+        [
+          "Times New Roman",
+          101
+        ]
+      ],
+      "explicit_sizes_by_char": [
+        [
+          "20.0",
+          210
+        ],
+        [
+          "16.0",
+          125
+        ],
+        [
+          "18.0",
+          6
+        ]
+      ],
+      "counts_including_group_children": {
+        "PLACEHOLDER (14)": 1,
+        "TEXT_BOX (17)": 3,
+        "AUTO_SHAPE (1)": 9,
+        "GROUP (6)": 2
+      }
+    }
+  ],
+  "selected_pages": [
+    {
+      "deck": 1,
+      "page": 6,
+      "purpose": "三阶段架构、蓝橙主次、深蓝图标和页底结论",
+      "asset": "assets/reference/deck01-p06.jpg"
+    },
+    {
+      "deck": 1,
+      "page": 7,
+      "purpose": "输入约束目标、三步方法与图标容器",
+      "asset": "assets/reference/deck01-p07.jpg"
+    },
+    {
+      "deck": 1,
+      "page": 10,
+      "purpose": "上下双机制、编号步骤、场景图与公式",
+      "asset": "assets/reference/deck01-p10.jpg"
+    },
+    {
+      "deck": 1,
+      "page": 11,
+      "purpose": "时间对齐、前后对照与公式区域",
+      "asset": "assets/reference/deck01-p11.jpg"
+    },
+    {
+      "deck": 1,
+      "page": 12,
+      "purpose": "轨迹重构、物理投影和门控三栏",
+      "asset": "assets/reference/deck01-p12.jpg"
+    },
+    {
+      "deck": 1,
+      "page": 16,
+      "purpose": "原生表格与统计曲线、关键数字强调",
+      "asset": "assets/reference/deck01-p16.jpg"
+    },
+    {
+      "deck": 1,
+      "page": 18,
+      "purpose": "约束效果验证与表格比较",
+      "asset": "assets/reference/deck01-p18.jpg"
+    },
+    {
+      "deck": 2,
+      "page": 7,
+      "purpose": "个人项目：贡献、结构图、结果对比与论文成果",
+      "asset": "assets/reference/deck02-p07.jpg"
+    },
+    {
+      "deck": 2,
+      "page": 12,
+      "purpose": "能力基础、目标方向和支撑关系",
+      "asset": "assets/reference/deck02-p12.jpg"
+    },
+    {
+      "deck": 3,
+      "page": 3,
+      "purpose": "科学问题、策略、四任务、应用价值",
+      "asset": "assets/reference/deck03-p03.jpg"
+    },
+    {
+      "deck": 3,
+      "page": 5,
+      "purpose": "研究基础、创新、指标与支撑条件",
+      "asset": "assets/reference/deck03-p05.jpg"
+    },
+    {
+      "deck": 4,
+      "page": 2,
+      "purpose": "新旧技术左右对比",
+      "asset": "assets/reference/deck04-p02.jpg"
+    },
+    {
+      "deck": 4,
+      "page": 3,
+      "purpose": "新旧流程上下对比",
+      "asset": "assets/reference/deck04-p03.jpg"
+    },
+    {
+      "deck": 5,
+      "page": 1,
+      "purpose": "研究基础与未来计划单页骨架",
+      "asset": "assets/reference/deck05-p01.jpg"
+    }
+  ]
+}

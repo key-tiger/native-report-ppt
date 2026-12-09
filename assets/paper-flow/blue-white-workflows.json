@@ -1,0 +1,1843 @@
+{
+  "schema_version": 1,
+  "palette": {
+    "blue": "002060",
+    "white": "FFFFFF"
+  },
+  "coordinate_system": "All boxes and points use a 1000-unit width; y uses the same scale. Fit uniformly in the target area.",
+  "font_scaling": "Font and stroke sizes are points at reference_size_in; they scale with the fitted diagram.",
+  "templates": [
+    {
+      "id": "BW01",
+      "name": "三输入汇聚与先选路后控制",
+      "use": "多种条件汇入生成模块；先筛选，再将选中方案交给控制器；末端状态反馈到输入。",
+      "source_page": 13,
+      "source_file": "汇报ppt (2).pptx",
+      "source_sha256": "cb0e429adde634ea7915280bd645497aa43e72ec7dc089f13f5f1c26ae6da45a",
+      "source_group": "lwt:revision:flow:SanD:F01-F11:C07",
+      "reference_size_in": [
+        8.55,
+        3.42
+      ],
+      "canvas": [
+        1000,
+        400.0
+      ],
+      "items": [
+        {
+          "type": "region",
+          "id": "region-0",
+          "box": [
+            0.0,
+            52.631579,
+            963.74269,
+            116.959064
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-0",
+          "box": [
+            6.432749,
+            57.309942,
+            88.888889,
+            107.602339
+          ],
+          "text": "条件\n与生成",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "region",
+          "id": "region-1",
+          "box": [
+            0.0,
+            183.625731,
+            963.74269,
+            113.450292
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-1",
+          "box": [
+            6.432749,
+            188.304094,
+            88.888889,
+            104.093567
+          ],
+          "text": "选路\n与跟踪",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "region",
+          "id": "region-2",
+          "box": [
+            0.0,
+            311.111111,
+            963.74269,
+            88.888889
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-2",
+          "box": [
+            6.432749,
+            315.789474,
+            88.888889,
+            79.532164
+          ],
+          "text": "复核\n与执行",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "node",
+          "id": "history",
+          "box": [
+            126.315789,
+            66.666667,
+            249.122807,
+            39.766082
+          ],
+          "label_box": [
+            130.409357,
+            67.251462,
+            240.935673,
+            38.596491
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "深度历史",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-00",
+          "start": [
+            250.877193,
+            106.432749
+          ],
+          "end": [
+            250.877193,
+            114.619883
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "goal",
+          "box": [
+            403.508772,
+            66.666667,
+            249.122807,
+            39.766082
+          ],
+          "label_box": [
+            407.602339,
+            67.251462,
+            240.935673,
+            38.596491
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "相对局部目标",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-01",
+          "start": [
+            528.070175,
+            106.432749
+          ],
+          "end": [
+            528.070175,
+            114.619883
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "direction",
+          "box": [
+            680.701754,
+            66.666667,
+            249.122807,
+            39.766082
+          ],
+          "label_box": [
+            684.795322,
+            67.251462,
+            240.935673,
+            38.596491
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "上一轮路径方向",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-02",
+          "start": [
+            805.263158,
+            106.432749
+          ],
+          "end": [
+            805.263158,
+            114.619883
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-03",
+          "start": [
+            250.877193,
+            114.619883
+          ],
+          "end": [
+            805.263158,
+            114.619883
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-04",
+          "start": [
+            528.654971,
+            114.619883
+          ],
+          "end": [
+            528.654971,
+            123.976608
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "generate",
+          "box": [
+            126.315789,
+            123.976608,
+            803.508772,
+            39.766082
+          ],
+          "label_box": [
+            130.409357,
+            124.561404,
+            795.321637,
+            38.596491
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "SanD 生成多条局部候选",
+          "font_pt": 16.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-05",
+          "start": [
+            528.654971,
+            163.74269
+          ],
+          "end": [
+            528.654971,
+            196.491228
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "select-before-mpc",
+          "box": [
+            126.315789,
+            196.491228,
+            803.508772,
+            39.766082
+          ],
+          "label_box": [
+            130.409357,
+            197.076023,
+            795.321637,
+            38.596491
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "整机预筛＋ESDF 几何评分选路",
+          "font_pt": 16.0,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-06",
+          "start": [
+            528.654971,
+            236.25731
+          ],
+          "end": [
+            528.654971,
+            251.461988
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "track-selected",
+          "box": [
+            126.315789,
+            251.461988,
+            803.508772,
+            39.766082
+          ],
+          "label_box": [
+            130.409357,
+            252.046784,
+            795.321637,
+            38.596491
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "所选一路交由四舵轮 MPC 跟踪",
+          "font_pt": 16.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-07",
+          "start": [
+            528.654971,
+            291.227942
+          ],
+          "end": [
+            528.654971,
+            304.093567
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-08",
+          "start": [
+            528.654971,
+            304.093567
+          ],
+          "end": [
+            315.789474,
+            304.093567
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-09",
+          "start": [
+            315.789474,
+            304.093567
+          ],
+          "end": [
+            315.789474,
+            333.333333
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "swept-volume-check",
+          "box": [
+            126.315789,
+            333.333333,
+            380.116959,
+            46.783626
+          ],
+          "label_box": [
+            130.409357,
+            333.918129,
+            371.929825,
+            45.614035
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "优化轨迹与整机扫掠复核",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-10",
+          "start": [
+            506.432621,
+            356.725146
+          ],
+          "end": [
+            549.707602,
+            356.725146
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "execute",
+          "box": [
+            549.707602,
+            333.333333,
+            380.116959,
+            46.783626
+          ],
+          "label_box": [
+            553.80117,
+            333.918129,
+            371.929825,
+            45.614035
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "执行首步并更新状态",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-11",
+          "start": [
+            929.824561,
+            356.725146
+          ],
+          "end": [
+            996.491228,
+            356.725146
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-12",
+          "start": [
+            996.491228,
+            356.725146
+          ],
+          "end": [
+            996.491228,
+            42.105263
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-13",
+          "start": [
+            996.491228,
+            42.105263
+          ],
+          "end": [
+            250.877193,
+            42.105263
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-14",
+          "start": [
+            250.877193,
+            42.105263
+          ],
+          "end": [
+            250.877193,
+            66.666667
+          ],
+          "arrow": true,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "label",
+          "id": "feedback",
+          "box": [
+            701.754386,
+            0.0,
+            298.245614,
+            30.409357
+          ],
+          "text": "状态与观测反馈",
+          "font_pt": 12.5,
+          "bold": false,
+          "align": "right"
+        }
+      ],
+      "topology": [
+        {
+          "from": "history",
+          "to": "generate"
+        },
+        {
+          "from": "goal",
+          "to": "generate"
+        },
+        {
+          "from": "direction",
+          "to": "generate"
+        },
+        {
+          "from": "generate",
+          "to": "select-before-mpc"
+        },
+        {
+          "from": "select-before-mpc",
+          "to": "track-selected"
+        },
+        {
+          "from": "track-selected",
+          "to": "swept-volume-check"
+        },
+        {
+          "from": "swept-volume-check",
+          "to": "execute"
+        },
+        {
+          "from": "execute",
+          "to": "history",
+          "kind": "feedback"
+        }
+      ]
+    },
+    {
+      "id": "BW02",
+      "name": "候选并行优化与统一选优",
+      "use": "生成候选后分流至并行处理单元，再汇合评分、复核、执行，并反馈观测。",
+      "source_page": 15,
+      "source_file": "汇报ppt (2).pptx",
+      "source_sha256": "cb0e429adde634ea7915280bd645497aa43e72ec7dc089f13f5f1c26ae6da45a",
+      "source_group": "lwt:revision:flow:NoMaD:F01-F03-F11:C07",
+      "reference_size_in": [
+        5.7,
+        3.45
+      ],
+      "canvas": [
+        1000,
+        605.263158
+      ],
+      "items": [
+        {
+          "type": "region",
+          "id": "region-0",
+          "box": [
+            0.0,
+            78.947368,
+            945.614035,
+            177.192982
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-0",
+          "box": [
+            9.649123,
+            85.964912,
+            133.333333,
+            163.157895
+          ],
+          "text": "观测\n与生成",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "region",
+          "id": "region-1",
+          "box": [
+            0.0,
+            277.192982,
+            945.614035,
+            189.473684
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-1",
+          "box": [
+            9.649123,
+            284.210526,
+            133.333333,
+            175.438596
+          ],
+          "text": "预筛\n与优化",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "region",
+          "id": "region-2",
+          "box": [
+            0.0,
+            489.473684,
+            945.614035,
+            115.789474
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-2",
+          "box": [
+            9.649123,
+            496.491228,
+            133.333333,
+            101.754386
+          ],
+          "text": "选优\n与执行",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "node",
+          "id": "condition",
+          "box": [
+            163.157895,
+            100.0,
+            736.842105,
+            59.649123
+          ],
+          "label_box": [
+            169.298246,
+            100.877193,
+            724.561404,
+            57.894737
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "RGB 历史＋当前拓扑目标图像",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-00",
+          "start": [
+            531.578947,
+            159.649123
+          ],
+          "end": [
+            531.578947,
+            185.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "generate",
+          "box": [
+            163.157895,
+            185.964912,
+            736.842105,
+            59.649123
+          ],
+          "label_box": [
+            169.298246,
+            186.842105,
+            724.561404,
+            57.894737
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "NoMaD 生成多条局部候选",
+          "font_pt": 14.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-01",
+          "start": [
+            531.578947,
+            245.614035
+          ],
+          "end": [
+            531.578947,
+            296.491228
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "prescreen",
+          "box": [
+            163.157895,
+            296.491228,
+            736.842105,
+            59.649123
+          ],
+          "label_box": [
+            169.298246,
+            297.368421,
+            724.561404,
+            57.894737
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "米制／坐标适配＋整机预筛",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-02",
+          "start": [
+            531.578947,
+            356.140351
+          ],
+          "end": [
+            531.578947,
+            368.421053
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-03",
+          "start": [
+            268.421053,
+            368.421053
+          ],
+          "end": [
+            794.736842,
+            368.421053
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-04",
+          "start": [
+            268.421053,
+            368.421053
+          ],
+          "end": [
+            268.421053,
+            385.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "candidate-mpc-0",
+          "box": [
+            163.157895,
+            385.964912,
+            210.526316,
+            75.438596
+          ],
+          "label_box": [
+            169.298246,
+            386.842105,
+            198.245422,
+            73.684211
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "四舵轮\nMPC 优化",
+          "font_pt": 14.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-05",
+          "start": [
+            268.421053,
+            461.403509
+          ],
+          "end": [
+            268.421053,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-06",
+          "start": [
+            531.578947,
+            368.421053
+          ],
+          "end": [
+            531.578947,
+            385.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "candidate-mpc-1",
+          "box": [
+            426.315789,
+            385.964912,
+            210.526316,
+            75.438596
+          ],
+          "label_box": [
+            432.45614,
+            386.842105,
+            198.245422,
+            73.684211
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "四舵轮\nMPC 优化",
+          "font_pt": 14.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-07",
+          "start": [
+            531.578947,
+            461.403509
+          ],
+          "end": [
+            531.578947,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-08",
+          "start": [
+            794.736842,
+            368.421053
+          ],
+          "end": [
+            794.736842,
+            385.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "candidate-mpc-2",
+          "box": [
+            689.473684,
+            385.964912,
+            210.526316,
+            75.438596
+          ],
+          "label_box": [
+            695.614035,
+            386.842105,
+            198.245422,
+            73.684211
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "四舵轮\nMPC 优化",
+          "font_pt": 14.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-09",
+          "start": [
+            794.736842,
+            461.403509
+          ],
+          "end": [
+            794.736842,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-10",
+          "start": [
+            268.421053,
+            477.192982
+          ],
+          "end": [
+            794.736842,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-11",
+          "start": [
+            268.421053,
+            477.192982
+          ],
+          "end": [
+            268.421053,
+            510.526316
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "final-0",
+          "box": [
+            163.157895,
+            510.526316,
+            210.526316,
+            82.45614
+          ],
+          "label_box": [
+            169.298246,
+            511.403509,
+            198.245422,
+            80.701563
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "可行轨迹\n评分选优",
+          "font_pt": 13.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "node",
+          "id": "final-1",
+          "box": [
+            426.315789,
+            510.526316,
+            210.526316,
+            82.45614
+          ],
+          "label_box": [
+            432.45614,
+            511.403509,
+            198.245422,
+            80.701563
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "优化轨迹\n扫掠复核",
+          "font_pt": 13.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-12",
+          "start": [
+            373.684211,
+            551.754386
+          ],
+          "end": [
+            426.315789,
+            551.754386
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "final-2",
+          "box": [
+            689.473684,
+            510.526316,
+            210.526316,
+            82.45614
+          ],
+          "label_box": [
+            695.614035,
+            511.403509,
+            198.245422,
+            80.701563
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "执行首步\n更新状态",
+          "font_pt": 13.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-13",
+          "start": [
+            636.842105,
+            551.754386
+          ],
+          "end": [
+            689.473684,
+            551.754386
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-14",
+          "start": [
+            900.0,
+            551.754386
+          ],
+          "end": [
+            994.736842,
+            551.754386
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-15",
+          "start": [
+            994.736842,
+            551.754386
+          ],
+          "end": [
+            994.736842,
+            63.157895
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-16",
+          "start": [
+            994.736842,
+            63.157895
+          ],
+          "end": [
+            531.578947,
+            63.157895
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-17",
+          "start": [
+            531.578947,
+            63.157895
+          ],
+          "end": [
+            531.578947,
+            100.0
+          ],
+          "arrow": true,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "label",
+          "id": "feedback",
+          "box": [
+            517.54386,
+            0.0,
+            482.45614,
+            45.614035
+          ],
+          "text": "状态与观测反馈",
+          "font_pt": 12.5,
+          "bold": false,
+          "align": "right"
+        }
+      ],
+      "topology": [
+        {
+          "from": "condition",
+          "to": "generate"
+        },
+        {
+          "from": "generate",
+          "to": "prescreen"
+        },
+        {
+          "from": "prescreen",
+          "to": "candidate-mpc-0"
+        },
+        {
+          "from": "prescreen",
+          "to": "candidate-mpc-1"
+        },
+        {
+          "from": "prescreen",
+          "to": "candidate-mpc-2"
+        },
+        {
+          "from": "candidate-mpc-0",
+          "to": "final-0"
+        },
+        {
+          "from": "candidate-mpc-1",
+          "to": "final-0"
+        },
+        {
+          "from": "candidate-mpc-2",
+          "to": "final-0"
+        },
+        {
+          "from": "final-0",
+          "to": "final-1"
+        },
+        {
+          "from": "final-1",
+          "to": "final-2"
+        },
+        {
+          "from": "final-2",
+          "to": "condition",
+          "kind": "feedback"
+        }
+      ]
+    },
+    {
+      "id": "BW03",
+      "name": "先验与桥模型生成及并行优化",
+      "use": "上游使用先验与修正模块生成候选；下游并行优化、汇合选择并执行反馈。",
+      "source_page": 17,
+      "source_file": "汇报ppt (2).pptx",
+      "source_sha256": "cb0e429adde634ea7915280bd645497aa43e72ec7dc089f13f5f1c26ae6da45a",
+      "source_group": "lwt:revision:flow:NaviBridger:F01-F03-F11:C07",
+      "reference_size_in": [
+        5.7,
+        3.45
+      ],
+      "canvas": [
+        1000,
+        605.263158
+      ],
+      "items": [
+        {
+          "type": "region",
+          "id": "region-0",
+          "box": [
+            0.0,
+            78.947368,
+            945.614035,
+            177.192982
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-0",
+          "box": [
+            9.649123,
+            85.964912,
+            133.333333,
+            163.157895
+          ],
+          "text": "观测\n与生成",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "region",
+          "id": "region-1",
+          "box": [
+            0.0,
+            277.192982,
+            945.614035,
+            189.473684
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-1",
+          "box": [
+            9.649123,
+            284.210526,
+            133.333333,
+            175.438596
+          ],
+          "text": "预筛\n与优化",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "region",
+          "id": "region-2",
+          "box": [
+            0.0,
+            489.473684,
+            945.614035,
+            115.789474
+          ]
+        },
+        {
+          "type": "label",
+          "id": "stage-2",
+          "box": [
+            9.649123,
+            496.491228,
+            133.333333,
+            101.754386
+          ],
+          "text": "选优\n与执行",
+          "font_pt": 13.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "node",
+          "id": "condition",
+          "box": [
+            163.157895,
+            100.0,
+            736.842105,
+            59.649123
+          ],
+          "label_box": [
+            169.298246,
+            100.877193,
+            724.561404,
+            57.894737
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "RGB 历史＋当前拓扑目标图像",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-00",
+          "start": [
+            531.578947,
+            159.649123
+          ],
+          "end": [
+            531.578947,
+            185.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "generate",
+          "box": [
+            163.157895,
+            185.964912,
+            736.842105,
+            59.649123
+          ],
+          "label_box": [
+            169.298246,
+            186.842105,
+            724.561404,
+            57.894737
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "配套 CVAE＋扩散桥生成候选",
+          "font_pt": 14.5,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-01",
+          "start": [
+            531.578947,
+            245.614035
+          ],
+          "end": [
+            531.578947,
+            296.491228
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "prescreen",
+          "box": [
+            163.157895,
+            296.491228,
+            736.842105,
+            59.649123
+          ],
+          "label_box": [
+            169.298246,
+            297.368421,
+            724.561404,
+            57.894737
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "米制／坐标适配＋整机预筛",
+          "font_pt": 14.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-02",
+          "start": [
+            531.578947,
+            356.140351
+          ],
+          "end": [
+            531.578947,
+            368.421053
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-03",
+          "start": [
+            268.421053,
+            368.421053
+          ],
+          "end": [
+            794.736842,
+            368.421053
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-04",
+          "start": [
+            268.421053,
+            368.421053
+          ],
+          "end": [
+            268.421053,
+            385.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "candidate-mpc-0",
+          "box": [
+            163.157895,
+            385.964912,
+            210.526316,
+            75.438596
+          ],
+          "label_box": [
+            169.298246,
+            386.842105,
+            198.245422,
+            73.684211
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "四舵轮\nMPC 优化",
+          "font_pt": 14.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-05",
+          "start": [
+            268.421053,
+            461.403509
+          ],
+          "end": [
+            268.421053,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-06",
+          "start": [
+            531.578947,
+            368.421053
+          ],
+          "end": [
+            531.578947,
+            385.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "candidate-mpc-1",
+          "box": [
+            426.315789,
+            385.964912,
+            210.526316,
+            75.438596
+          ],
+          "label_box": [
+            432.45614,
+            386.842105,
+            198.245422,
+            73.684211
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "四舵轮\nMPC 优化",
+          "font_pt": 14.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-07",
+          "start": [
+            531.578947,
+            461.403509
+          ],
+          "end": [
+            531.578947,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-08",
+          "start": [
+            794.736842,
+            368.421053
+          ],
+          "end": [
+            794.736842,
+            385.964912
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "candidate-mpc-2",
+          "box": [
+            689.473684,
+            385.964912,
+            210.526316,
+            75.438596
+          ],
+          "label_box": [
+            695.614035,
+            386.842105,
+            198.245422,
+            73.684211
+          ],
+          "core": true,
+          "line_pt": 0.85,
+          "text": "四舵轮\nMPC 优化",
+          "font_pt": 14.0,
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-09",
+          "start": [
+            794.736842,
+            461.403509
+          ],
+          "end": [
+            794.736842,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-10",
+          "start": [
+            268.421053,
+            477.192982
+          ],
+          "end": [
+            794.736842,
+            477.192982
+          ],
+          "arrow": false,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-11",
+          "start": [
+            268.421053,
+            477.192982
+          ],
+          "end": [
+            268.421053,
+            510.526316
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "final-0",
+          "box": [
+            163.157895,
+            510.526316,
+            210.526316,
+            82.45614
+          ],
+          "label_box": [
+            169.298246,
+            511.403509,
+            198.245422,
+            80.701563
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "可行轨迹\n评分选优",
+          "font_pt": 13.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "node",
+          "id": "final-1",
+          "box": [
+            426.315789,
+            510.526316,
+            210.526316,
+            82.45614
+          ],
+          "label_box": [
+            432.45614,
+            511.403509,
+            198.245422,
+            80.701563
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "优化轨迹\n扫掠复核",
+          "font_pt": 13.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-12",
+          "start": [
+            373.684211,
+            551.754386
+          ],
+          "end": [
+            426.315789,
+            551.754386
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "node",
+          "id": "final-2",
+          "box": [
+            689.473684,
+            510.526316,
+            210.526316,
+            82.45614
+          ],
+          "label_box": [
+            695.614035,
+            511.403509,
+            198.245422,
+            80.701563
+          ],
+          "core": false,
+          "line_pt": 0.85,
+          "text": "执行首步\n更新状态",
+          "font_pt": 13.5,
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "type": "segment",
+          "id": "edge-13",
+          "start": [
+            636.842105,
+            551.754386
+          ],
+          "end": [
+            689.473684,
+            551.754386
+          ],
+          "arrow": true,
+          "dashed": false,
+          "feedback": false,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-14",
+          "start": [
+            900.0,
+            551.754386
+          ],
+          "end": [
+            994.736842,
+            551.754386
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-15",
+          "start": [
+            994.736842,
+            551.754386
+          ],
+          "end": [
+            994.736842,
+            63.157895
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-16",
+          "start": [
+            994.736842,
+            63.157895
+          ],
+          "end": [
+            531.578947,
+            63.157895
+          ],
+          "arrow": false,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "segment",
+          "id": "edge-17",
+          "start": [
+            531.578947,
+            63.157895
+          ],
+          "end": [
+            531.578947,
+            100.0
+          ],
+          "arrow": true,
+          "dashed": true,
+          "feedback": true,
+          "line_pt": 1.25
+        },
+        {
+          "type": "label",
+          "id": "feedback",
+          "box": [
+            517.54386,
+            0.0,
+            482.45614,
+            45.614035
+          ],
+          "text": "状态与观测反馈",
+          "font_pt": 12.5,
+          "bold": false,
+          "align": "right"
+        }
+      ],
+      "topology": [
+        {
+          "from": "condition",
+          "to": "generate"
+        },
+        {
+          "from": "generate",
+          "to": "prescreen"
+        },
+        {
+          "from": "prescreen",
+          "to": "candidate-mpc-0"
+        },
+        {
+          "from": "prescreen",
+          "to": "candidate-mpc-1"
+        },
+        {
+          "from": "prescreen",
+          "to": "candidate-mpc-2"
+        },
+        {
+          "from": "candidate-mpc-0",
+          "to": "final-0"
+        },
+        {
+          "from": "candidate-mpc-1",
+          "to": "final-0"
+        },
+        {
+          "from": "candidate-mpc-2",
+          "to": "final-0"
+        },
+        {
+          "from": "final-0",
+          "to": "final-1"
+        },
+        {
+          "from": "final-1",
+          "to": "final-2"
+        },
+        {
+          "from": "final-2",
+          "to": "condition",
+          "kind": "feedback"
+        }
+      ]
+    }
+  ]
+}
